@@ -57,9 +57,12 @@ rOCCI-server packages are currently not available, but they will become availabl
 
 
 
+= Testing =
+
+== Smoke Tests ==
 
 
 
-= TODOs =
+== Monitoring Probes ==
 
-''Internal Notes: [[rOCCI-Server Admin Guide TODOs]]''
+There are currently no monitoring (e.g., Nagios) probes available for the rOCCI-server. They may be published at a later date.
