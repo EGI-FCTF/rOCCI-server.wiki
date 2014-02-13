@@ -3,6 +3,16 @@
 
 = Installation and Configuration =
 
+== Installing rOCCI-server ==
+
+=== From Repository ===
+
+'''TODO'''
+
+
+
+=== From Source ===
+
 
 
 = Maintenance =
