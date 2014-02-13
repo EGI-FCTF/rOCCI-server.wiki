@@ -1,6 +1,6 @@
 = Introduction =
 
-<B><FONT COLOR="lightred">This Guide is just being created. It is not ready for use!</font></B>
+'''<span style="color: red;">This Guide is just being created. It is not ready for use!</span>'''
 
 = Installation and Configuration =
 
