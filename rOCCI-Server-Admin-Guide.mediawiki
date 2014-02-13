@@ -33,13 +33,15 @@ rOCCI-server packages are currently not available, but they will become availabl
 <LI>Install Ruby-specific prerequisites. '''Be sure'' to install them as gems rather than repository packages!
  gem install bundler
 </LI>
-<LI>Create <code>rocci</code> service account and change identity:
+<LI>Create <code>rocci</code> service account, create installation directory and change identity:
  adduser --system --disabled-password --group --shell /bin/sh --home /var/lib/rocci rocci
+ mkdir -p /opt/rOCCI-server
+ chown rocci:rocci /opt/rOCCI-server
  su - rocci
 </LI>
 <LI>Clone code from GitHub. Make sure you are using the ''MASTER'' branch:
- git clone https://github.com/gwdg/rOCCI-server.git
- cd rOCCI-server
+ git clone https://github.com/gwdg/rOCCI-server.git /opt/rOCCI-server
+ cd /opt/rOCCI-server
  git checkout master
 </LI>
 <LI>Install Ruby dependencies
