@@ -17,17 +17,22 @@ rOCCI-server packages are currently not available, but they will become availabl
 ''Note: For now, instructions are given for MASTER. No stable releases available yet.''
 
 1. Make sure your Ruby version is at least 1.9.2. 
-2. Install prerequisites:
+2. Install system prerequisites:
  git
- bundler
+ ruby-dev
  libxml2-dev
  libxslt1-dev
  libexpat1-dev
-3. Clone code from GitHub:
+3. Create <code>rocci</code> service account and change identity:
+ adduser --system --disabled-password --home /var/lib/rocci rocci
+ su - rocci
+4. Clone code from GitHub. Make sure you are using the ''MASTER'' branch:
  git clone https://github.com/gwdg/rOCCI-server.git
- git checkout master
-4. Install Ruby dependencies
  cd rOCCI-server
+ git checkout master
+5. Install Ruby-specific prerequisites. '''Be sure'' to install them as gems rather than repository packages!
+ gem install bundler
+6. Install Ruby dependencies
  bundle install
 
 
