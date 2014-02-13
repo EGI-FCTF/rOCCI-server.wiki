@@ -7,7 +7,7 @@
 
 === From Repository ===
 
-rOCCI-server packages are currently not available, but they will become available at a later date. The only installation method currently supported is installation [[rOCCI Server Admin Guide#From Source from source]]
+rOCCI-server packages are currently not available, but they will become available at a later date. The only installation method currently supported is installation [[rOCCI Server Admin Guide#From Source]]
 
 
 
