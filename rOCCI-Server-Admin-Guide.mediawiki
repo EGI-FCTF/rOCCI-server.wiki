@@ -27,12 +27,14 @@ rOCCI-server packages are currently not available, but they will become availabl
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
-|<code>apt-get install -y git ruby-dev</code><BR><code>gem install bundler</code>
-|<code>yum install -y</code><BR><code>gem install bundler</code>
+|<code>apt-get install -y git ruby-dev</code>
+|<code>yum install -y</code><BR>
 |-
 |''Tested in Debian 7 Wheezy''
 |
 |}
+5. Install Ruby-specific prerequisites. '''Be sure'' to install them as gems rather than repository packages!
+ gem install bundler
 3. Create <code>rocci</code> service account and change identity:
  adduser --system --disabled-password --group --shell /bin/sh --home /var/lib/rocci rocci
  su - rocci
@@ -40,8 +42,6 @@ rOCCI-server packages are currently not available, but they will become availabl
  git clone https://github.com/gwdg/rOCCI-server.git
  cd rOCCI-server
  git checkout master
-5. Install Ruby-specific prerequisites. '''Be sure'' to install them as gems rather than repository packages!
- gem install bundler
 6. Install Ruby dependencies
  bundle install
 
