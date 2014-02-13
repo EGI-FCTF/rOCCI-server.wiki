@@ -34,7 +34,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 |
 |}
 3. Create <code>rocci</code> service account and change identity:
- adduser --system --disabled-password --home /var/lib/rocci rocci
+ adduser --system --disabled-password --group --home /var/lib/rocci rocci
  su - rocci
 4. Clone code from GitHub. Make sure you are using the ''MASTER'' branch:
  git clone https://github.com/gwdg/rOCCI-server.git
