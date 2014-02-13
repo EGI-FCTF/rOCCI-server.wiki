@@ -30,7 +30,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 | <code>apt-get install -y git ruby-dev</code>
 | <code>yum install -y</code>
 |-
-|Tested in Debian 7 Wheezy
+|''Tested in Debian 7 Wheezy''
 |
 |}
 3. Create <code>rocci</code> service account and change identity:
