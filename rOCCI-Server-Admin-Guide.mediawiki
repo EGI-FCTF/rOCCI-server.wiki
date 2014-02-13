@@ -23,6 +23,16 @@ rOCCI-server packages are currently not available, but they will become availabl
  libxml2-dev
  libxslt1-dev
  libexpat1-dev
+{|
+! APT-based distributions
+! RPM-based distributions
+|-
+| <code>apt-get install -y git ruby-dev</code>
+| <code>yum install -y</code>
+|-
+|Tested in Debian 7 Wheezy
+|
+|}
 3. Create <code>rocci</code> service account and change identity:
  adduser --system --disabled-password --home /var/lib/rocci rocci
  su - rocci
