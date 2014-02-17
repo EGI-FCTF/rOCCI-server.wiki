@@ -51,6 +51,9 @@ rOCCI-server packages are currently not available, but they will become availabl
 
 == Installing Backends ==
 
+rOCCI-server comes bundled with supported backends. In case you have followed this guide to install the rOCCI-sever, you will find backends in <code>/opt/rOCCI-server/etc/backends</code>. Currently (Spring 2014) there are two backends bundled: ''OpenNebula'' and the ''Dummy'' backend.
+
+
 === OpenNebula Backend ===
 
 
