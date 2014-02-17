@@ -6,7 +6,7 @@ Just a collection of notes. Do not use unless you know what you are doing!
  
  #NFS Server
  apt-get install nfs-kernel-server
-
+ 
  #Install ONe 
  wget http://downloads.opennebula.org/repo/Debian/repo.key
  apt-key add repo.key
@@ -17,12 +17,9 @@ Just a collection of notes. Do not use unless you know what you are doing!
  #Augment Config if necessary (Nested testing environment)
  sed -i 's/"kvm" ]/"qemu" ]/' /etc/one/oned.conf
  sed -i 's/127.0.0.1/0.0.0.0/' /etc/one/sunstone-server.conf
-
+ 
  #Start
  service nfs start
  service libvirtd start
  service opennebula start
  service opennebula-sunstone start
-
-
- 
