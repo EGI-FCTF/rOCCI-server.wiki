@@ -59,7 +59,12 @@ Unless you plan to use the ''Dummy'' backend only, '''your cloud manager should 
 
 === OpenNebula Backend ===
 
+<OL>
+<LI>Make sure OpenNebula is already installed in your environment.
+</LI>
 
+
+</OL>
 
 === Dummy Backend ===
 
