@@ -84,3 +84,13 @@ In case you have installed rOCCI-server from source, you can also obtain updates
 == Monitoring Probes ==
 
 There are currently no monitoring (e.g., Nagios) probes available for the rOCCI-server. They may be published at a later date.
+
+= Troubleshooting ==
+
+== FAQ ==
+
+There are currently no questions asked frequently enough to merit inclusion.
+
+== Report Issues ==
+
+Use rOCCI-server's GitHub Issues to report problems or contact the developers with your issues: https://github.com/EGI-FCTF/rOCCI-server/issues
