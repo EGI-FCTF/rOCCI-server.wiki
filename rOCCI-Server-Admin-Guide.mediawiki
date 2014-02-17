@@ -66,6 +66,12 @@ The Dummy backend is intended for testing purposes only.
 
 = Maintenance =
 
+== Updates from source ==
+
+In case you have installed rOCCI-server from source, you can also obtain updates that way. To update, do the following:
+ cd /opt/rOCCI-server
+ git pull
+ bundle update
 
 
 
