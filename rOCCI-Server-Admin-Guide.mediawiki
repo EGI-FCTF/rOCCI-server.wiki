@@ -51,6 +51,15 @@ rOCCI-server packages are currently not available, but they will become availabl
 
 == Installing Backends ==
 
+=== OpenNebula Backend ===
+
+
+
+=== Dummy Backend ===
+
+The Dummy backend is intended for testing purposes only.
+
+
 
 = Maintenance =
 
