@@ -23,7 +23,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
-|<code>apt-get install -y git ruby-dev libssl-dev</code>
+|<code>apt-get install -y git ruby-dev libssl-dev memcached</code>
 |<code>yum install -y</code><BR>
 |-
 |''Tested in Debian 7 Wheezy''
