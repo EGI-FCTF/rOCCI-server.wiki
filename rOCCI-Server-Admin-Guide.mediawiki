@@ -85,7 +85,7 @@ In case you have installed rOCCI-server from source, you can also obtain updates
 
 There are currently no monitoring (e.g., Nagios) probes available for the rOCCI-server. They may be published at a later date.
 
-= Troubleshooting ==
+= Troubleshooting =
 
 == FAQ ==
 
