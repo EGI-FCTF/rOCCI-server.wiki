@@ -4,6 +4,8 @@
 
 [http://occi-wg.org/ OCCI] (the [http://occi-wg.org/ Open Cloud Computing Interface]) is a standard by the [http://www.ogf.org/ Open Grid Forum], specifying a protocol and API to perform various remote management tasks in clouds. The rOCCI-server extends cloud managers, which are not OCCI-compliant natively, with its own OCCI interface. It is based on the rOCCI (Ruby OCCI) Framework.
 
+== Architecture ==
+
 = Installation and Configuration =
 
 == Installing rOCCI-server ==
