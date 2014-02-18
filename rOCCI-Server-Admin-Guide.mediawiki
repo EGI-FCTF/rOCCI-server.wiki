@@ -48,7 +48,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  apache2-threaded-dev build-essential
  
  cat &lt;&lt; EOF &gt; /etc/apache2/sites-available/occi-ssl
- &lt;VirtualHost *:3000&gt;
+ &lt;VirtualHost *:11443&gt;
     SSLEngine on
     SSLProtocol all
     SSLCertificateFile /etc/grid-security/hostcert.pem
@@ -71,6 +71,8 @@ rOCCI-server packages are currently not available, but they will become availabl
  &lt;/VirtualHost&gt;
  EOF
  
+ echo Listen 11443 >> /etc/apache2/ports.conf
+
  a2enmod ssl
  a2ensite occi-ssl
 |<code>yum install -y</code><BR>
