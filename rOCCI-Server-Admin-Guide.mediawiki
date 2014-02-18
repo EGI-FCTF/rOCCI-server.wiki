@@ -29,7 +29,19 @@ rOCCI-server packages are currently not available, but they will become availabl
 |-
 |
  apt-get install -y git ruby-dev libssl-dev memcached
- apt-get install -y libcurl4-openssl-dev \
+|<code>yum install -y</code><BR>
+|-
+|''Tested in Debian 7 Wheezy''
+|
+|}
+</LI>
+<LI>If you plan to access rOCCI-server  through Passenger/apache, continue by installing and configuring the Apache Web Server. '''Make sure''' the host certificate and key are already in place where <code>mod_ssl</code> expects them <code>/etc/ssl/private/</code>!
+{|
+! APT-based distributions (Debian, Ubuntu, &hellip;)
+! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
+|-
+|
+apt-get install -y libcurl4-openssl-dev \
  apache2-mpm-worker libapr1-dev libaprutil1-dev \
  apache2-threaded-dev
  
@@ -52,20 +64,6 @@ rOCCI-server packages are currently not available, but they will become availabl
     &lt;/Directory&gt;
  &lt;/VirtualHost&gt;
  EOF
-|<code>yum install -y</code><BR>
-|-
-|''Tested in Debian 7 Wheezy''
-|
-|}
-</LI>
-<LI>If you plan to access rOCCI-server  through Passenger/apache, continue by installing and configuring the Apache Web Server. '''Make sure''' the host certificate and key are already in place where <code>mod_ssl</code> expects them <code>/etc/ssl/private/</code>!
-{|
-! APT-based distributions (Debian, Ubuntu, &hellip;)
-! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
-|-
-|<code>apt-get install -y libcurl4-openssl-dev \</code><BR>
-<code>apache2-mpm-worker libapr1-dev libaprutil1-dev \</code><BR>
-<code>apache2-threaded-dev</code>
 |<code>yum install -y</code><BR>
 |-
 |''Tested in Debian 7 Wheezy''
