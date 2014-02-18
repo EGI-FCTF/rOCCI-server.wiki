@@ -125,7 +125,7 @@ You may make rOCCI-server listen on a port different than the default 11443. The
 # <code>/etc/apache2/ports.conf</code>, using the <code>Listen</code> directive
 # <code>/etc/apache2/sites-available/occi-ssl</code> in the <code>VirtualHost</code> tag
 # <code>/opt/rOCCI-server/etc/production.yml</code>, the <code>port</code> attribute
-Choose whichever port you want, but keep the setting aligned across al three locations. After changing port settings in all three files, restart the WebServer with
+Choose whichever port you want, but keep the setting aligned across all three locations. After changing port settings in all three files, restart the WebServer with
  service apache2 restart
 
 = Testing =
