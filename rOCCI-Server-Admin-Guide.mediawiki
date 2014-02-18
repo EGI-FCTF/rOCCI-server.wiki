@@ -31,8 +31,8 @@ rOCCI-server packages are currently not available, but they will become availabl
 <code># If you plan to access rOCCI-server</code><BR>
 <code># through Passenger/apache, install</code><BR>
 <code># also the following:</code><BR>
-<code>apt-get install -y libcurl4-openssl-dev \</code>
-<code>apache2-mpm-worker libapr1-dev libaprutil1-dev \</code>
+<code>apt-get install -y libcurl4-openssl-dev \</code><BR>
+<code>apache2-mpm-worker libapr1-dev libaprutil1-dev \</code><BR>
 <code>apache2-threaded-dev</code>
 |<code>yum install -y</code><BR>
 |-
