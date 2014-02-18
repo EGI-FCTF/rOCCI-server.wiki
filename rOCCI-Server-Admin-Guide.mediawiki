@@ -46,35 +46,6 @@ rOCCI-server packages are currently not available, but they will become availabl
  apt-get install -y libcurl4-openssl-dev \
  apache2-mpm-worker libapr1-dev libaprutil1-dev \
  apache2-threaded-dev build-essential
- 
- cat &lt;&lt; EOF &gt; /etc/apache2/sites-available/occi-ssl
- &lt;VirtualHost *:11443&gt;
-    SSLEngine on
-    SSLProtocol all
-    SSLCertificateFile /etc/grid-security/hostcert.pem
-    SSLCertificateKeyFile /etc/grid-security/hostkey.pem
-    SSLCACertificatePath /etc/grid-security/certificates
-    SSLVerifyClient optional
-    SSLVerifyDepth 10
-    SSLOptions +StdEnvVars
- 
-    ##RackEnv development
-    RackEnv production
-    LogLevel info
- 
-    ServerName localhost
-    DocumentRoot /opt/rOCCI-server/public
-    &lt;Directory /opt/rOCCI-server/public&gt;
-        Allow from all
-        Options -MultiViews
-    &lt;/Directory&gt;
- &lt;/VirtualHost&gt;
- EOF
- 
- echo Listen 11443 >> /etc/apache2/ports.conf
-
- a2enmod ssl
- a2ensite occi-ssl
 |<code>yum install -y</code><BR>
 |-
 |''Tested in Debian 7 Wheezy''
@@ -105,8 +76,36 @@ rOCCI-server packages are currently not available, but they will become availabl
 </LI>
 <LI>Finalize Web Server configuration as <code>root</code> an restart
  exit
+ cat &lt;&lt; EOF &gt; /etc/apache2/sites-available/occi-ssl
+ &lt;VirtualHost *:11443&gt;
+    SSLEngine on
+    SSLProtocol all
+    SSLCertificateFile /etc/grid-security/hostcert.pem
+    SSLCertificateKeyFile /etc/grid-security/hostkey.pem
+    SSLCACertificatePath /etc/grid-security/certificates
+    SSLVerifyClient optional
+    SSLVerifyDepth 10
+    SSLOptions +StdEnvVars
+ 
+    ##RackEnv development
+    RackEnv production
+    LogLevel info
+ 
+    ServerName localhost
+    DocumentRoot /opt/rOCCI-server/public
+    &lt;Directory /opt/rOCCI-server/public&gt;
+        Allow from all
+        Options -MultiViews
+    &lt;/Directory&gt;
+ &lt;/VirtualHost&gt;
+ EOF
+ 
+ echo Listen 11443 >> /etc/apache2/ports.conf
  cp /opt/rOCCI-server/passenger.load /etc/apache2/mods-available/
+
  a2enmod passenger
+ a2enmod ssl
+ a2ensite occi-ssl
  service apache2 restart
 </OL>
 
