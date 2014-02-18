@@ -27,11 +27,31 @@ rOCCI-server packages are currently not available, but they will become availabl
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
-|<code>apt-get install -y git ruby-dev libssl-dev memcached</code><BR>
-<code># 
-<code>apt-get install -y libcurl4-openssl-dev \</code><BR>
-<code>apache2-mpm-worker libapr1-dev libaprutil1-dev \</code><BR>
-<code>apache2-threaded-dev</code>
+|
+ apt-get install -y git ruby-dev libssl-dev memcached
+ apt-get install -y libcurl4-openssl-dev \
+ apache2-mpm-worker libapr1-dev libaprutil1-dev \
+ apache2-threaded-dev
+ 
+ cat << EOF > /etc/apache2/sites-available/occi-ssl
+ <VirtualHost *:443>
+    SSLEngine on
+    SSLProtocol all
+    SSLCertificateFile /etc/ssl/certs/server.crt
+    SSLCertificateKeyFile /etc/ssl/private/server.key
+    SSLCACertificatePath /etc/ssl/certs
+    SSLVerifyClient optional
+    SSLVerifyDepth 10
+    SSLOptions +StdEnvVars
+ 
+    ServerName localhost
+    DocumentRoot /opt/rOCCI-server/public
+    <Directory /opt/rOCCI-server/public>
+        Allow from all
+        Options -MultiViews
+    </Directory>
+ </VirtualHost>
+ EOF
 |<code>yum install -y</code><BR>
 |-
 |''Tested in Debian 7 Wheezy''
