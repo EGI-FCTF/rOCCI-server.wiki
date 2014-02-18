@@ -72,7 +72,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 </LI>
 <LI>Install Passenger Apache module.
  bundle exec passenger-install-apache2-module --auto
- bundle exec passenger-install-apache2-module --snippet &gt; passenger.load
+ bundle exec passenger-install-apache2-module --snippet > passenger.load
 </LI>
 <LI>Finalize Web Server configuration as <code>root</code> an restart
  exit
