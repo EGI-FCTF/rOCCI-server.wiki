@@ -57,6 +57,9 @@ rOCCI-server packages are currently not available, but they will become availabl
 <LI>Install Ruby dependencies
  bundle install
 </LI>
+<LI>Install Passenger Apache module:
+ bundle exec passenger-install-apache2-module
+</LI>
 </OL>
 
 == Installing Backends ==
