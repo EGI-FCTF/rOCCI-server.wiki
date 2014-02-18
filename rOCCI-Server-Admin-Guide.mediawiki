@@ -51,9 +51,9 @@ rOCCI-server packages are currently not available, but they will become availabl
  &lt;VirtualHost *:443&gt;
     SSLEngine on
     SSLProtocol all
-    SSLCertificateFile /etc/ssl/certs/server.crt
-    SSLCertificateKeyFile /etc/ssl/private/server.key
-    SSLCACertificatePath /etc/ssl/certs
+    SSLCertificateFile /etc/grid-security/hostcert.pem
+    SSLCertificateKeyFile /etc/grid-security/hostkey.pem
+    SSLCACertificatePath /etc/grid-security/certificates
     SSLVerifyClient optional
     SSLVerifyDepth 10
     SSLOptions +StdEnvVars
