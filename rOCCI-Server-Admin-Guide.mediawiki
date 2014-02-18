@@ -73,13 +73,12 @@ rOCCI-server packages are currently not available, but they will become availabl
  
  a2enmod ssl
  a2ensite occi-ssl
- service apache2 restart
 |<code>yum install -y</code><BR>
 |-
 |''Tested in Debian 7 Wheezy''
 |
 |}
-Note: The last command will warn, "<code>Warning: DocumentRoot [/opt/rOCCI-server/public] does not exist</code>". This is OK, the directory will be created in one of the following steps.
+''Note: You do not need to restart Apache at this point. There will be another configuration change in the final step.''
 </LI>
 <LI>Install Ruby-specific prerequisites. '''Be sure'' to install them as gems rather than repository packages!
  gem install bundler
@@ -100,7 +99,13 @@ Note: The last command will warn, "<code>Warning: DocumentRoot [/opt/rOCCI-serve
 </LI>
 <LI>Install Passenger Apache module.
  bundle exec passenger-install-apache2-module --auto
+ bundle exec passenger-install-apache2-module --snippet &gt; passenger.load
 </LI>
+<LI>Finalize Web Server configuration as <code>root</code> an restart
+ exit
+ cp /opt/rOCCI-server/passenger.load /etc/apache2/mods-available/
+ a2enmod passenger
+
 </OL>
 
 == Installing Backends ==
@@ -132,8 +137,7 @@ In case you have installed rOCCI-server from source, you can also obtain updates
  cd /opt/rOCCI-server
  git pull
  bundle update
-
-
+ service apache2 restart
 
 = Testing =
 
