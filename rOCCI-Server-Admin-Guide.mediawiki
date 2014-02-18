@@ -21,7 +21,9 @@ rOCCI-server packages are currently not available, but they will become availabl
 ''Note: For now, instructions are given for MASTER. No stable releases available yet.''
 
 <OL>
-<LI>Make sure your Ruby version is at least 1.9.2.</LI>
+<LI>Make sure your Ruby version is at least 1.9.2.
+ ruby -v
+</LI>
 <LI>Install system prerequisites:
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
