@@ -64,6 +64,10 @@ rOCCI-server packages are currently not available, but they will become availabl
     &lt;/Directory&gt;
  &lt;/VirtualHost&gt;
  EOF
+ 
+ a2enmod ssl
+ a2ensite occi-ssl
+ service apache2 restart
 |<code>yum install -y</code><BR>
 |-
 |''Tested in Debian 7 Wheezy''
