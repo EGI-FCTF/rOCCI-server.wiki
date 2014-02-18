@@ -74,7 +74,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  bundle exec passenger-install-apache2-module --auto
  bundle exec passenger-install-apache2-module --snippet > passenger.load
 </LI>
-<LI>Finalize Web Server configuration as <code>root</code> an restart
+<LI>Finalize Web Server configuration as <code>root</code> and restart
  exit
  
  cp /opt/rOCCI-server/examples/etc/apache2/sites-enabled/occi-ssl /etc/apache2/sites-enabled/
