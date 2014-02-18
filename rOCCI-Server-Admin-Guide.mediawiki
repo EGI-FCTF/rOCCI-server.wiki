@@ -76,33 +76,11 @@ rOCCI-server packages are currently not available, but they will become availabl
 </LI>
 <LI>Finalize Web Server configuration as <code>root</code> an restart
  exit
- cat &lt;&lt; EOF &gt; /etc/apache2/sites-available/occi-ssl
- &lt;VirtualHost *:11443&gt;
-    SSLEngine on
-    SSLProtocol all
-    SSLCertificateFile /etc/grid-security/hostcert.pem
-    SSLCertificateKeyFile /etc/grid-security/hostkey.pem
-    SSLCACertificatePath /etc/grid-security/certificates
-    SSLVerifyClient optional
-    SSLVerifyDepth 10
-    SSLOptions +StdEnvVars
  
-    ##RackEnv development
-    RackEnv production
-    LogLevel info
- 
-    ServerName localhost
-    DocumentRoot /opt/rOCCI-server/public
-    &lt;Directory /opt/rOCCI-server/public&gt;
-        Allow from all
-        Options -MultiViews
-    &lt;/Directory&gt;
- &lt;/VirtualHost&gt;
- EOF
- 
+ cp /opt/rOCCI-server/examples/etc/apache2/sites-enabled/occi-ssl /etc/apache2/sites-enabled/
  echo Listen 11443 >> /etc/apache2/ports.conf
  cp /opt/rOCCI-server/passenger.load /etc/apache2/mods-available/
-
+ 
  a2enmod passenger
  a2enmod ssl
  a2ensite occi-ssl
