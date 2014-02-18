@@ -74,7 +74,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  bundle exec passenger-install-apache2-module --auto
  bundle exec passenger-install-apache2-module --snippet > passenger.load
 </LI>
-<LI>Finalize Web Server configuration as <code>root</code> and restart
+<LI>Finalize Web Server configuration as <code>root</code> and restart. This step relies on an example config file, which may be modified to your needs. Consult the maintenance section for more.
  exit
  
  cp /opt/rOCCI-server/examples/etc/apache2/sites-enabled/occi-ssl /etc/apache2/sites-enabled/
@@ -116,6 +116,17 @@ In case you have installed rOCCI-server from source, you can also obtain updates
  cd /opt/rOCCI-server
  git pull
  bundle update
+
+== Changing Default Configuration ==
+
+=== Changing Default Listener Port ===
+
+You may make rOCCI-server listen on a port different than the default 11443. The port is set in three different locations:
+# <code>/etc/apache2/ports.conf</code>, using the <code>Lister</code> directive
+# <code>/etc/apache2/sites-available/occi-ssl</code> in the <code>VirtualHost</code> tag
+# <code>/opt/rOCCI-server/etc/production.yml</code>, the <code>port</code> attribute
+Choose whichever port you want, but keep the setting aligned across al three locations. After changing port settings in all three files, restart the WebServer with
+ service apache2 restart
 
 = Testing =
 
