@@ -33,8 +33,8 @@ rOCCI-server packages are currently not available, but they will become availabl
  apache2-mpm-worker libapr1-dev libaprutil1-dev \
  apache2-threaded-dev
  
- cat << EOF > /etc/apache2/sites-available/occi-ssl
- <VirtualHost *:443>
+ cat &lt;&lt; EOF &gt; /etc/apache2/sites-available/occi-ssl
+ &lt;VirtualHost *:443&gt;
     SSLEngine on
     SSLProtocol all
     SSLCertificateFile /etc/ssl/certs/server.crt
@@ -46,11 +46,11 @@ rOCCI-server packages are currently not available, but they will become availabl
  
     ServerName localhost
     DocumentRoot /opt/rOCCI-server/public
-    <Directory /opt/rOCCI-server/public>
+    &lt;Directory /opt/rOCCI-server/public&gt;
         Allow from all
         Options -MultiViews
-    </Directory>
- </VirtualHost>
+    &lt;/Directory&gt;
+ &lt;/VirtualHost&gt;
  EOF
 |<code>yum install -y</code><BR>
 |-
