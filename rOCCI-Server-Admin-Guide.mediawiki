@@ -105,7 +105,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  exit
  cp /opt/rOCCI-server/passenger.load /etc/apache2/mods-available/
  a2enmod passenger
-
+ service apache2 restart
 </OL>
 
 == Installing Backends ==
@@ -137,7 +137,6 @@ In case you have installed rOCCI-server from source, you can also obtain updates
  cd /opt/rOCCI-server
  git pull
  bundle update
- service apache2 restart
 
 = Testing =
 
