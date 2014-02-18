@@ -28,8 +28,12 @@ rOCCI-server packages are currently not available, but they will become availabl
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |<code>apt-get install -y git ruby-dev libssl-dev memcached</code><BR>
-<code>#If you plan to access rOCCI-server through Passenger/apache, install also the following:</code><BR>
-<code>apt-get install -y libcurl4-openssl-dev apache2-mpm-worker libapr1-dev libaprutil1-dev apache2-threaded-dev</code>
+<code># If you plan to access rOCCI-server</code><BR>
+<code># through Passenger/apache, install</code><BR>
+<code># also the following:</code><BR>
+<code>apt-get install -y libcurl4-openssl-dev \</code>
+<code>apache2-mpm-worker libapr1-dev libaprutil1-dev \</code>
+<code>apache2-threaded-dev</code>
 |<code>yum install -y</code><BR>
 |-
 |''Tested in Debian 7 Wheezy''
