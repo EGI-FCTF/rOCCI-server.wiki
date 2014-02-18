@@ -41,7 +41,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |
-apt-get install -y libcurl4-openssl-dev \
+ apt-get install -y libcurl4-openssl-dev \
  apache2-mpm-worker libapr1-dev libaprutil1-dev \
  apache2-threaded-dev
  
