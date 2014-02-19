@@ -112,7 +112,9 @@ Unless you plan to use the ''Dummy'' backend only, '''your cloud manager should 
 <OL>
 <LI>Make sure OpenNebula is already installed in your environment. Otherwise it is highest time to install it. Note that installation of OpenNebula is beyond the scope of this Admin Guide. You may find useful some of the available [http://opennebula.org/documentation/tutorials/ OpenNebula Tutorials].
 </LI>
-
+<LI>Edit file <code>/opt/rOCCI-server/etc/production.yml</code> and change attribute <code>backend</code> backend <code>opennebula</code> as shown:
+ backend: opennebula
+</LI>
 
 </OL>
 
