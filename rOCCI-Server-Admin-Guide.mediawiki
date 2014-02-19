@@ -109,6 +109,7 @@ Unless you plan to use the ''Dummy'' backend only, '''your cloud manager should 
 
 === OpenNebula Backend ===
 
+The OpenNebula backend is bundled with rOCCI-server. There is no need to download it from elsewhere. Just follow these steps:
 <OL>
 <LI>Make sure OpenNebula is already installed in your environment. Otherwise it is highest time to install it. Note that installation of OpenNebula is beyond the scope of this Admin Guide. You may find useful some of the available [http://opennebula.org/documentation/tutorials/ OpenNebula Tutorials].
 </LI>
