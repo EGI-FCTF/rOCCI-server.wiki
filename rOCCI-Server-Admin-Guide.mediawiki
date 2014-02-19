@@ -8,7 +8,9 @@
 
 In a typical installation, shown in Figure&nbsp;1, the rOCCI-server is accessed through the Apache HTTP Server. Since the OpenNebula backend is the flagship of rOCCI-server backend development, you will typically find it paired with the OpenNebula Cloud Manager.
 
-[[img/rOCCI-server-ecosystem.png|alt=rOCCI-server ecosystem|Fig.&nbsp;1: rOCCI-server in a typical setup|align=center]]
+[[img/rOCCI-server-ecosystem.png|Frame|alt=Fig.&nbsp;1: rOCCI-server in a typical setup|align=center]]
+
+
 
 The following differences from Figure&nbsp;1 may appear in production, if the site so prefers:
 # The HTTP server and the Cloud Manager may be located on '''separate machines'''. In that case, the rOCCI-server is installed with the HTTP server.
