@@ -6,6 +6,10 @@
 
 == Architecture ==
 
+In a typical installation, shown in Figure&nbsp;1, the rOCCI-server is accessed through the Apache HTTP Server. Since the OpenNebula backend is the flagship of rOCCI-server backend development, you will typically find it paired with OpenNebula.
+
+
+
 = Installation and Configuration =
 
 == Installing rOCCI-server ==
