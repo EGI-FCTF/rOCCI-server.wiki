@@ -149,6 +149,12 @@ Choose whichever port you want, but keep the setting aligned across all three lo
 
 == Smoke Tests ==
 
+There are several simple tests you may perform to check you have installed rOCCI-server correctly:
+
+<OL>
+<LI>Use your browser to connect to the rOCCI server port. 
+</LI>
+</OL>
 
 
 == Monitoring Probes ==
