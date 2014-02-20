@@ -91,7 +91,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 <LI>Finalize Web Server configuration as <code>root</code> and restart. This step relies on an example config file, which may be modified to your needs. Consult the maintenance section for more.
  exit
  
- cp /opt/rOCCI-server/examples/etc/apache2/sites-enabled/occi-ssl /etc/apache2/sites-enabled/
+ cp /opt/rOCCI-server/examples/etc/apache2/sites-enabled/occi-ssl /etc/apache2/sites-available/
  echo Listen 11443 >> /etc/apache2/ports.conf
  cp /opt/rOCCI-server/passenger.load /etc/apache2/mods-available/
  
