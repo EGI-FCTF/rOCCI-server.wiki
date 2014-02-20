@@ -101,15 +101,15 @@ rOCCI-server packages are currently not available, but they will become availabl
  service apache2 restart
 </OL>
 
-== Installing Backends ==
+== Configuring Backends ==
 
-rOCCI-server comes bundled with supported backends. In case you have followed this guide to install the rOCCI-sever, you will find backends in <code>/opt/rOCCI-server/etc/backends</code>. Currently (Spring 2014) there are two backends bundled: ''OpenNebula'' and the ''Dummy'' backend. Alternative (extra) backends can be copied into that directory.
+rOCCI-server comes bundled with supported backends. In case you have followed this guide to install the rOCCI-sever, you will find backend configuration files in <code>/opt/rOCCI-server/etc/backends</code>. Currently (Spring 2014) there are two backends bundled: ''OpenNebula'' and the ''Dummy'' backend.
 
 Unless you plan to use the ''Dummy'' backend only, '''your cloud manager should already be installed at this point.'''
 
 === OpenNebula Backend ===
 
-The OpenNebula backend is bundled with rOCCI-server. There is no need to download it from elsewhere. Just follow these steps:
+The OpenNebula backend is bundled with rOCCI-server. Follow these steps to configure and activate it:
 <OL>
 <LI>Make sure OpenNebula is already installed in your environment. Otherwise it is highest time to install it. Note that installation of OpenNebula is beyond the scope of this Admin Guide. You may find useful some of the available [http://opennebula.org/documentation/tutorials/ OpenNebula Tutorials].
 </LI>
@@ -121,7 +121,8 @@ The OpenNebula backend is bundled with rOCCI-server. There is no need to downloa
 
 === Dummy Backend ===
 
-The Dummy backend is intended for testing purposes only. It is enabled by default, you do not need to make any changes to use it.
+The Dummy backend is intended for testing purposes only. It is enabled by default, you do not need to make any changes to use it. If you have been using a different backend previously, and wish to revert to ''dummy'', edit file <code>/opt/rOCCI-server/etc/production.yml</code> and change attribute <code>backend</code> to <code>dummy</code> as shown:
+ backend: dummy
 
 
 
