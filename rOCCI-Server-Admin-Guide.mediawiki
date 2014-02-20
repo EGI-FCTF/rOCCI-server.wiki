@@ -13,7 +13,7 @@ In a typical installation, shown in Figure&nbsp;1, the rOCCI-server is accessed 
 '''Fig.&nbsp;1:''' rOCCI-server in a typical setup
 |The following differences from Figure&nbsp;1, which shows a typical set-up as envisioned by rOCCI-server developers, may appear in production if the site so prefers:
 # The HTTP server and the Cloud Manager may be located on '''separate machines'''. In that case, the rOCCI-server is installed with the HTTP server.
-# A '''different HTTP server''' can be used. [http://nginx.org/ NGiNX] is explicitly supported (including passenger). Finally, rOCCI-server can also be used stand-alone.
+# A '''different HTTP server''' can be used. [http://nginx.org/ NGiNX] is explicitly supported (including passenger). However, Apache is recommended as it provides SSL.
 # A '''different cloud manager''' can be used. This requires a corresponding backend. Note that at the time of this writing (Spring 2014) only the OpenNebula backend is available, but several others are in preparation.
 |}
 
