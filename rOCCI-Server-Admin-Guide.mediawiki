@@ -9,7 +9,7 @@
 In a typical installation, shown in Figure&nbsp;1, the rOCCI-server is accessed through the Apache HTTP Server. Since the OpenNebula backend is the flagship of rOCCI-server backend development, you will typically find it paired with the OpenNebula Cloud Manager.
 
 {|
-|[[img/rOCCI-server-ecosystem.png|alt=rOCCI-server in a typical setup]]
+|[[img/rOCCI-server-ecosystem.png|alt=rOCCI-server in a typical setup]]<BR>
 '''Fig.&nbsp;1:''' rOCCI-server in a typical setup
 |The following differences from Figure&nbsp;1, which shows a typical set-up as envisioned by rOCCI-server developers, may appear in production if the site so prefers:
 # The HTTP server and the Cloud Manager may be located on '''separate machines'''. In that case, the rOCCI-server is installed with the HTTP server.
@@ -22,8 +22,7 @@ In a typical installation, shown in Figure&nbsp;1, the rOCCI-server is accessed 
 The rOCCI-server was designed with 1:1 deployment in mind, i.e., one rOCCI-server instance per cloud manager. It is also possible to use multiple rOCCI-server instances to access a single cloud manager. However, it is '''impossible''' to use a single rOCCI-server to access multiple cloud managers, even should they all be running the same type of cloud manager &ndash; see Figure&nbsp;2.
 
 {|
-|[[img/rOCCI-multiples_800.png|alt=Supported deployment scenarios]]
-
+|[[img/rOCCI-multiples_800.png|alt=Supported deployment scenarios]]<BR>
 '''Fig.&nbsp;2:''' Supported deployment scenarios
 |}
 
