@@ -23,6 +23,7 @@ The rOCCI-server was designed with 1:1 deployment in mind, i.e., one rOCCI-serve
 
 {|
 |[[img/rOCCI-multiples_800.png|alt=Supported deployment scenarios]]
+
 '''Fig.&nbsp;2:''' Supported deployment scenarios
 |}
 
