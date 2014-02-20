@@ -26,7 +26,7 @@ The rOCCI-server was designed with 1:1 deployment in mind, i.e., one rOCCI-serve
 '''Fig.&nbsp;2:''' Supported / unsupported deployment scenarios
 |}
 
-
+Unless there is specific reason to do otherwise, install rOCCI-server instances with your cloud managers 1:1. Collocation is mildly recommended, but by no means necessary.
 
 = Installation and Configuration =
 
