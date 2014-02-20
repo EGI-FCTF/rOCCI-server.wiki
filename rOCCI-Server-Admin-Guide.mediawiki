@@ -107,6 +107,8 @@ rOCCI-server packages are currently not available, but they will become availabl
  a2enmod ssl
  a2ensite occi-ssl
  service apache2 restart
+<LI>''[Optional]'' As long as your site is a part of the EGI [http://www.egi.eu/infrastructure/cloud/ Federated Cloud infrastructure], or another infrastructure relying on Virtual Organization Management Services (VOMS), you also need to install the '''GridSite''' module for Apache. GridSite installation is beyond the scope of this guide, but there is [http://egee.cesnet.cz/cvsweb/SEC/GridSite_Install.pdf Official Documentation].
+</LI>
 </OL>
 
 == Configuring Backends ==
@@ -123,8 +125,6 @@ The OpenNebula backend is bundled with rOCCI-server. Follow these steps to confi
 </LI>
 <LI>Edit file <code>/opt/rOCCI-server/etc/production.yml</code> and change attribute <code>backend</code> to <code>opennebula</code> as shown:
  backend: opennebula
-</LI>
-<LI>''[Optional]'' As long as your site is a part of the EGI [http://www.egi.eu/infrastructure/cloud/ Federated Cloud infrastructure], or another infrastructure relying on Virtual Organization Management Services (VOMS), you also need to install the '''GridSite''' module for Apache. GridSite installation is beyond the scope of this guide, but there is [http://egee.cesnet.cz/cvsweb/SEC/GridSite_Install.pdf Official Documentation].
 </LI>
 </OL>
 
