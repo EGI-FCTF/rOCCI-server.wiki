@@ -177,6 +177,8 @@ There are currently no monitoring (e.g., Nagios) probes available for the rOCCI-
 
 There are currently no questions asked frequently enough to merit inclusion.
 
-== Report Issues ==
+== Reporting Issues ==
 
 Use rOCCI-server's GitHub Issues to report problems or contact the developers with your issues: https://github.com/EGI-FCTF/rOCCI-server/issues
+
+== Acknowlegments ==
