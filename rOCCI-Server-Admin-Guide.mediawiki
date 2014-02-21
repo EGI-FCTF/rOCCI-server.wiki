@@ -115,7 +115,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  bundle exec passenger-install-apache2-module --snippet > passenger.load
 </LI>
 <LI>Finalize Web Server configuration as <code>root</code> and restart. This step relies on an example config file, which may be modified to your needs. Consult the maintenance section for more.
- exit
+ if [ "`whoami`" == "rocci" ]; then exit; fi
  
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl /etc/apache2/sites-available/
  echo Listen 11443 >> /etc/apache2/ports.conf
