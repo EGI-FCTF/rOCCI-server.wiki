@@ -137,6 +137,10 @@ rOCCI-server packages are currently not available, but they will become availabl
  echo Listen 11443 >> /etc/httpd/conf/httpd.conf
  cp /opt/rOCCI-server/passenger.load /etc/httpd/conf.d/passenger.conf
  
+ # Enable Passenger module in SELinux
+ chcon -R -h -t httpd_sys_script_exec_t \
+ `head -n 1 /etc/httpd/conf.d/passenger.conf | awk '{ print $3 }'`
+
  service httpd restart
 |-
 |''Tested in Debian 7 Wheezy''
