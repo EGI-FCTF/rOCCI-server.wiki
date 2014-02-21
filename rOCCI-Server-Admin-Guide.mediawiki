@@ -84,7 +84,8 @@ rOCCI-server packages are currently not available, but they will become availabl
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |
- adduser --system --disabled-password --group --shell /bin/sh --home /var/lib/rocci rocci
+ adduser --system --disabled-password --group \
+ --shell /bin/sh --home /var/lib/rocci rocci
  mkdir -p /opt/rOCCI-server
  chown rocci:rocci /opt/rOCCI-server
  su - rocci
