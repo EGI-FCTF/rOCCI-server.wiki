@@ -120,7 +120,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |
- if [ "`whoami`" &#61;&#61; "rocci" ]; then exit; fi
+ if &#91; "`whoami`" &#61;&#61; "rocci" &#93;; then exit; fi
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl /etc/apache2/sites-available/
  echo Listen 11443 >> /etc/apache2/ports.conf
  cp /opt/rOCCI-server/passenger.load /etc/apache2/mods-available/
@@ -131,7 +131,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  service apache2 restart
  apt-get install -y git ruby-dev libssl-dev memcached
 |
- if [ "`whoami`" &#61;&#61; "rocci" ]; then exit; fi
+ if &#91; "`whoami`" &#61;&#61; "rocci" &#93;; then exit; fi
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl /etc/httpd/conf.d/occi-ssl.conf
  echo Listen 11443 >> /etc/httpd/conf/httpd.conf
  cp /opt/rOCCI-server/passenger.load /etc/apache2/mods-available/
