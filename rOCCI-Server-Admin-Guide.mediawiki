@@ -43,7 +43,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 ''Note: For now, instructions are given for MASTER. No stable releases available yet.''
 
 <OL>
-<LI>Make sure your Ruby version is at least 1.9.2.<BR>''Tip for SL6: [https://github.com/imeyer/ruby-1.9.3-rpm Ian Meyer's Guide] works well.''
+<LI>Make sure '''Ruby version at least 1.9.2''' is available to you &ndash; either already installed, or present in the repository.<BR>''Tip for SL6: [https://github.com/imeyer/ruby-1.9.3-rpm Ian Meyer's Guide] works well.''
 </LI>
 <LI>Install system prerequisites:
 {|
