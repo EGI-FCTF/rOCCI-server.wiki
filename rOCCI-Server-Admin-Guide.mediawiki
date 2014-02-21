@@ -70,7 +70,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  apache2-threaded-dev build-essential
 |
  yum install -y gcc-c++ curl-devel httpd \
- httpd-devel apr-devel apr-util-devel
+ httpd-devel apr-devel apr-util-devel mod_ssl
 |-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
