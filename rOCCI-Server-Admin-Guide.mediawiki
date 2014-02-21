@@ -135,7 +135,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl\
  /etc/httpd/conf.d/occi-ssl.conf
  echo Listen 11443 >> /etc/httpd/conf/httpd.conf
- cat /opt/rOCCI-server/passenger.load >> /etc/httpd/conf/httpd.conf
+ cp /opt/rOCCI-server/passenger.load /etc/httpd/conf.d/passenger.conf
  
  service httpd restart
 |-
