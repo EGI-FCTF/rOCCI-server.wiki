@@ -130,7 +130,6 @@ rOCCI-server packages are currently not available, but they will become availabl
  a2enmod ssl
  a2ensite occi-ssl
  service apache2 restart
- apt-get install -y git ruby-dev libssl-dev memcached
 |
  if &#91; "`whoami`" &#61;&#61; "rocci" &#93;; then exit; fi
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl\
