@@ -115,8 +115,12 @@ rOCCI-server packages are currently not available, but they will become availabl
  bundle exec passenger-install-apache2-module --snippet > passenger.load
 </LI>
 <LI>Finalize Web Server configuration as <code>root</code> and restart. This step relies on an example config file, which may be modified to your needs. Consult the maintenance section for more.
+{|
+! APT-based distributions (Debian, Ubuntu, &hellip;)
+! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
+|-
+|
  if [ "`whoami`" == "rocci" ]; then exit; fi
- 
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl /etc/apache2/sites-available/
  echo Listen 11443 >> /etc/apache2/ports.conf
  cp /opt/rOCCI-server/passenger.load /etc/apache2/mods-available/
@@ -125,6 +129,17 @@ rOCCI-server packages are currently not available, but they will become availabl
  a2enmod ssl
  a2ensite occi-ssl
  service apache2 restart
+ apt-get install -y git ruby-dev libssl-dev memcached
+|
+ if [ "`whoami`" == "rocci" ]; then exit; fi
+ cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl /etc/httpd/conf.d/occi-ssl.conf
+ echo Listen 11443 >> /etc/httpd/conf/httpd.conf
+ cp /opt/rOCCI-server/passenger.load /etc/apache2/mods-available/
+ 
+ service httpd restart
+|''Tested in Debian 7 Wheezy''
+|''Tested in SL 6.5 Carbon''
+|}
 <LI>''[Optional]'' As long as your site is a part of the EGI [http://www.egi.eu/infrastructure/cloud/ Federated Cloud infrastructure], or another infrastructure relying on Virtual Organization Management Services (VOMS), you also need to install the '''GridSite''' module for Apache. GridSite installation is beyond the scope of this guide, but [http://egee.cesnet.cz/cvsweb/SEC/GridSite_Install.pdf Official Documentation] is available.
 </LI>
 </OL>
