@@ -137,6 +137,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  cp /opt/rOCCI-server/passenger.load /etc/apache2/mods-available/
  
  service httpd restart
+|-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
 |}
