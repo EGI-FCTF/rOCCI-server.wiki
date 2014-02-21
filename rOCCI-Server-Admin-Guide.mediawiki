@@ -71,7 +71,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 |<code>yum install -y</code><BR>
 |-
 |''Tested in Debian 7 Wheezy''
-|
+|''Tested in SL 6.5 Carbon''
 |}
 ''Note: You do not need to restart Apache at this point. There will be another configuration change in the final step.''
 </LI>
@@ -79,10 +79,24 @@ rOCCI-server packages are currently not available, but they will become availabl
  gem install bundler
 </LI>
 <LI>Create <code>rocci</code> service account, create installation directory and change identity:
+{|
+! APT-based distributions (Debian, Ubuntu, &hellip;)
+! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
+|-
  adduser --system --disabled-password --group --shell /bin/sh --home /var/lib/rocci rocci
  mkdir -p /opt/rOCCI-server
  chown rocci:rocci /opt/rOCCI-server
  su - rocci
+|
+ mkdir /var/lib/rocci
+ adduser --system --shell /bin/sh --home /var/lib/rocci rocci
+ mkdir -p /opt/rOCCI-server
+ chown rocci:rocci /opt/rOCCI-server
+ su - rocci
+|-
+|''Tested in Debian 7 Wheezy''
+|''Tested in SL 6.5 Carbon''
+|}
 </LI>
 <LI>Clone code from GitHub. Make sure you are using the ''MASTER'' branch:
  git clone https://github.com/EGI-FCTF/rOCCI-server.git /opt/rOCCI-server
