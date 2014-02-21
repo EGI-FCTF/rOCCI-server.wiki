@@ -68,7 +68,8 @@ rOCCI-server packages are currently not available, but they will become availabl
  apt-get install -y libcurl4-openssl-dev \
  apache2-mpm-worker libapr1-dev libaprutil1-dev \
  apache2-threaded-dev build-essential
-|<code>yum install -y</code><BR>
+|
+yum install -y gcc-c++ curl-devel httpd httpd-devel apr-devel apr-util-devel
 |-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
