@@ -52,10 +52,11 @@ rOCCI-server packages are currently not available, but they will become availabl
 |-
 |
  apt-get install -y git ruby-dev libssl-dev memcached
-|<code>yum install -y</code><BR>
+|
+ yum install -y git openssl-devel memcached
 |-
 |''Tested in Debian 7 Wheezy''
-|
+|''Tested in SL 6.5 Carbon''
 |}
 </LI>
 <LI>If you plan to access rOCCI-server  through Passenger/apache (recommended), continue by installing and configuring the Apache Web Server. '''Make sure''' the host certificate and key are already in place where <code>mod_ssl</code> expects them!
