@@ -17,13 +17,20 @@ In a typical installation, shown in Figure&nbsp;1, the rOCCI-server is accessed 
 # A '''different cloud manager''' can be used. This requires a corresponding backend. Note that at the time of this writing (Spring 2014) only the OpenNebula backend is available, but several others are in preparation.
 |}
 
+For reference, you may also see Figure&nbsp;2, showing the essentials of rOCCI-server's internal structure. Understanding the architecture at that depth is not necessary for administration, but can be useful in case troubleshooting is required.
+
+{|
+|[[img/rOCCI-server-Internals_500.png|alt=rOCCI-server Internals]]<BR>
+'''Fig.&nbsp;2:''' rOCCI-server Internals
+|}
+
 === Deployment Scenarios ===
 
-The rOCCI-server was designed with 1:1 deployment in mind, i.e., one rOCCI-server instance per cloud manager. It is also possible to use multiple rOCCI-server instances to access a single cloud manager. However, it is '''impossible''' to use a single rOCCI-server to access multiple cloud managers, even should they all be running the same application &ndash; see Figure&nbsp;2.
+The rOCCI-server was designed with 1:1 deployment in mind, i.e., one rOCCI-server instance per cloud manager. It is also possible to use multiple rOCCI-server instances to access a single cloud manager. However, it is '''impossible''' to use a single rOCCI-server to access multiple cloud managers, even should they all be running the same application &ndash; see Figure&nbsp;3.
 
 {|
 |[[img/rOCCI-multiples_800.png|alt=Supported deployment scenarios]]<BR>
-'''Fig.&nbsp;2:''' Supported / unsupported deployment scenarios
+'''Fig.&nbsp;3:''' Supported / unsupported deployment scenarios
 |}
 
 Unless there is specific reason to do otherwise, install rOCCI-server instances with your cloud managers 1:1. Collocation is mildly recommended, but by no means necessary.
