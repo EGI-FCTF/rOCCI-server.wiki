@@ -22,7 +22,7 @@ For reference, you may also see Figure&nbsp;2, showing the essentials of rOCCI-s
 {|
 |[[img/rOCCI-server-Internals_500.png|alt=rOCCI-server Internals]]<BR>
 '''Fig.&nbsp;2:''' rOCCI-server Internals
-| The tasks of the individual components are mostly obvious. Still there are a few notes to clarify
+| The tasks of the individual components are mostly obvious. Still here are a few notes to clarify
 * '''Rack middleware''' components wrap around the core of the application to act upon / augment the passing request data.
 * Methods provided by the '''API''' map 1:1 on requests defined by the OCCI standard.
 |}
