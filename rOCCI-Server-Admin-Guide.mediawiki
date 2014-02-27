@@ -184,7 +184,7 @@ The OpenNebula backend is bundled with rOCCI-server. Follow these steps to confi
 </LI>
 <LI>Create a <code>rocci</code> account for the rOCCI-server backend in OpenNebula and make it a member of the <code>oneadmin</code> group:
  su - oneadmin
- oneuser create rocci '<edited>' --driver server_cipher
+ oneuser create rocci '<actual_password_edited_out>' --driver server_cipher
  oneuser chgrp rocci oneadmin
  exit
 </LI>
@@ -194,7 +194,7 @@ The OpenNebula backend is bundled with rOCCI-server. Follow these steps to confi
  SetEnv ROCCI_SERVER_BACKEND          opennebula
 </LI>
 <LI>attribute <code>ROCCI_SERVER_ONE_PASSWD</code> must be set to give the password for the <code>rocci</code> user set up in the previous step:
- SetEnv ROCCI_SERVER_ONE_PASSWD       <edited>
+ SetEnv ROCCI_SERVER_ONE_PASSWD       <actual_password_edited_out>
 </LI>
 </OL>
 </LI>
@@ -242,7 +242,7 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 '''Fig.&nbsp;4:''' Example model listing in a browser
 </LI>
 <LI>Use a command-line client to get the OCCI model:
- curl --insecure -u 'rocci:<edited>' https://$(hostname -f):11443/-/
+ curl --insecure -u 'rocci:<actual_password_edited_out>' https://$(hostname -f):11443/-/
 You should receive a text rendering of the OCCI model, looking approximately like the following:
 [[img/rOCCI-server-model-listing-txt-example.png|alt=Model listing example -- command line]]<BR>
 '''Fig.&nbsp;5:''' Example model listing in the command line
