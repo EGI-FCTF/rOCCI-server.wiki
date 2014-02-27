@@ -239,6 +239,8 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 </LI>
 <LI>Use a command-line client to get the OCCI model:
  curl --insecure -u 'rocci:<edited>' https://`hostname -f`:11443/-/
+You should receive a text rendering of the OCCI model, looking approximately like the following:
+ 
 </OL>
 
 
