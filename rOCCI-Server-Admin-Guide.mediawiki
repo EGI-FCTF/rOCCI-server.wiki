@@ -198,7 +198,7 @@ The OpenNebula backend is bundled with rOCCI-server. Follow these steps to confi
 
 === Dummy Backend ===
 
-The Dummy backend is intended for testing purposes only. It is enabled by default, you do not need to make any changes to use it. If you have been using a different backend previously, and wish to revert to ''dummy'', edit file <code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively, and change attribute <code>backend</code> to <code>dummy</code> as shown:
+The Dummy backend is intended for testing purposes only. It is enabled by default, you do not need to make any changes to use it. If you have been using a different backend previously, and wish to revert to ''dummy'', edit file <code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively, and change attribute <code>ROCCI_SERVER_BACKEND</code> to <code>dummy</code> as shown:
  SetEnv ROCCI_SERVER_BACKEND          dummy
 
 
