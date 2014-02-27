@@ -190,7 +190,7 @@ The OpenNebula backend is bundled with rOCCI-server. Follow these steps to confi
  SetEnv ROCCI_SERVER_BACKEND          opennebula
 </LI>
 <LI>attribute <code>ROCCI_SERVER_ONE_PASSWD</code> must be set to give the password for the <code>rocci</code> user set up in the previous step:
- SetEnv ROCCI_SERVER_ONE_PASSWD  <edited>
+ SetEnv ROCCI_SERVER_ONE_PASSWD       <edited>
 </LI>
 </OL>
 </LI>
