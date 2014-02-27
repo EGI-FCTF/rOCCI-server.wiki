@@ -162,7 +162,11 @@ rOCCI-server packages are currently not available, but they will become availabl
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
 |}
-<LI>''[Optional]'' As long as your site is a part of the EGI [http://www.egi.eu/infrastructure/cloud/ Federated Cloud infrastructure], or another infrastructure relying on Virtual Organization Management Services (VOMS), you also need to install the '''GridSite''' module for Apache. GridSite installation is beyond the scope of this guide, but [http://egee.cesnet.cz/cvsweb/SEC/GridSite_Install.pdf Official Documentation] is available.
+<LI>''[Optional]'' As long as your site is a part of the EGI [http://www.egi.eu/infrastructure/cloud/ Federated Cloud infrastructure], or another infrastructure relying on Virtual Organization Management Services (VOMS), you also need to install the [http://egee.cesnet.cz/cvsweb/SEC/GridSite_Install.pdf  '''GridSite''' module for Apache]. Follow these steps:
+<OL>
+<LI>Choose repository to install from.
+</LI>
+</OL>
 </LI>
 </OL>
 
