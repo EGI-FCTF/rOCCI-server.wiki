@@ -227,11 +227,14 @@ Choose whichever port you want, but keep the setting aligned across all three lo
 
 == Smoke Tests ==
 
-There are several simple tests you may perform to check you have installed rOCCI-server correctly:
+There are several simple tests you may perform to check you have installed rOCCI-server correctly. Try any of these:
 
 <OL>
-<LI>Use your browser to connect to the rOCCI server port. 
+<LI>Use your browser to connect to the rOCCI server port, asking for the OCCI model (<code>/-/</code>):
+ https://rocci-server.example.com:11443/-/
 </LI>
+<LI>Use a command-line client to get the OCCI model:
+ curl --insecure -u 'rocci:<edited>' https://`hostname -f`:11443/-/
 </OL>
 
 
