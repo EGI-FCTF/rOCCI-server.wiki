@@ -178,8 +178,8 @@ The OpenNebula backend is bundled with rOCCI-server. Follow these steps to confi
 <OL>
 <LI>Make sure OpenNebula is already installed in your environment. Otherwise it is highest time to install it. Note that installation of OpenNebula is beyond the scope of this Admin Guide. You may find useful some of the available [http://opennebula.org/documentation/tutorials/ OpenNebula Tutorials].
 </LI>
-<LI>Edit file <code>/opt/rOCCI-server/etc/production.yml</code> and change attribute <code>backend</code> to <code>opennebula</code> as shown:
- backend: opennebula
+<LI>Edit Virtual Host configuration file <code>/etc/apache2/sites-available/occi-ssl</code> and change attribute <code>ROCCI_SERVER_BACKEND</code> to <code>opennebula</code> as shown:
+ SetEnv ROCCI_SERVER_BACKEND          opennebula
 </LI>
 </OL>
 
