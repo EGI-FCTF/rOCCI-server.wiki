@@ -132,7 +132,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |
- if &#91; "`whoami`" &#61;&#61; "rocci" &#93;; then exit; fi
+ if &#91; "$(whoami)" &#61;&#61; "rocci" &#93;; then exit; fi
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl\
  /etc/apache2/sites-available/
  echo Listen 11443 >> /etc/apache2/ports.conf
@@ -143,14 +143,14 @@ rOCCI-server packages are currently not available, but they will become availabl
  a2ensite occi-ssl
  service apache2 restart
 |
- if &#91; "`whoami`" &#61;&#61; "rocci" &#93;; then exit; fi
+ if &#91; "$(whoami)" &#61;&#61; "rocci" &#93;; then exit; fi
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl\
  /etc/httpd/conf.d/occi-ssl.conf
  echo Listen 11443 >> /etc/httpd/conf/httpd.conf
  cp /opt/rOCCI-server/passenger.load /etc/httpd/conf.d/passenger.conf
  
  # Allow passenger in SELinux
- chcon -R -h -t httpd_sys_script_exec_t `head -n 1 /etc/httpd/conf.d/passenger.conf &#124; awk '{ print $3 }'`
+ chcon -R -h -t httpd_sys_script_exec_t $(head -n 1 /etc/httpd/conf.d/passenger.conf &#124; awk '{ print $3 }')
  # Allow port 11443 in SELinux
  semanage port -a -t http_port_t -p tcp 11443
  # Temporarily:
@@ -238,7 +238,7 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 '''Fig.&nbsp;4:''' Example model listing in a browser
 </LI>
 <LI>Use a command-line client to get the OCCI model:
- curl --insecure -u 'rocci:<edited>' https://`hostname -f`:11443/-/
+ curl --insecure -u 'rocci:<edited>' https://$(hostname -f):11443/-/
 You should receive a text rendering of the OCCI model, looking approximately like the following:
 [[img/rOCCI-server-model-listing-txt-example.png|alt=Model listing example -- command line]]<BR>
 '''Fig.&nbsp;5:''' Example model listing in the command line
