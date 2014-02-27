@@ -234,7 +234,7 @@ There are several simple tests you may perform to check you have installed rOCCI
  https://rocci-server.example.com:11443/-/
 You should receive a rendering of the current model. For instance, for fresh OpenNebula, an example of a correct model listing is shown in Figure&nbsp;4:
 
-[[img/rOCCI-server-model-listing-example.png|alt=Model listing example -- browser]]<BR>
+[[img/rOCCI-server-model-listing-example.png|alt=Model listing example -- browser|width=820px]]<BR>
 '''Fig.&nbsp;4:''' Example model listing in a browser
 </LI>
 <LI>Use a command-line client to get the OCCI model:
