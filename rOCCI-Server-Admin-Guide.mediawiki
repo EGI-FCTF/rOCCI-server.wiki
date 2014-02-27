@@ -178,12 +178,21 @@ The OpenNebula backend is bundled with rOCCI-server. Follow these steps to confi
 <OL>
 <LI>Make sure OpenNebula is already installed in your environment. Otherwise it is highest time to install it. Note that installation of OpenNebula is beyond the scope of this Admin Guide. You may find useful some of the available [http://opennebula.org/documentation/tutorials/ OpenNebula Tutorials].
 </LI>
-<LI>Edit Virtual Host configuration file <code>/etc/apache2/sites-available/occi-ssl</code> and change attribute <code>ROCCI_SERVER_BACKEND</code> to <code>opennebula</code> as shown:
- SetEnv ROCCI_SERVER_BACKEND          opennebula
-</LI>
 <LI>Create a <code>rocci</code> account for the rOCCI-server backend in OpenNebula and make it a member of the <code>oneadmin</code> group:
+ su - oneadmin
  oneuser create rocci '<edited>' --driver server_cipher
  oneuser chgrp rocci oneadmin
+ exit
+</LI>
+<LI>Edit Virtual Host configuration file <code>/etc/apache2/sites-available/occi-ssl</code> and change the following:
+<OL>
+<LI>attribute <code>ROCCI_SERVER_BACKEND</code> must be set to <code>opennebula</code> as shown:
+ SetEnv ROCCI_SERVER_BACKEND          opennebula
+</LI>
+<LI>attribute <code>ROCCI_SERVER_ONE_PASSWD</code> must be set to give the password for the <code>rocci</code> user set up in the previous step:
+ SetEnv ROCCI_SERVER_ONE_PASSWD  <edited>
+</LI>
+</OL>
 </LI>
 </OL>
 
