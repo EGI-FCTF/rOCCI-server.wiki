@@ -232,6 +232,7 @@ There are several simple tests you may perform to check you have installed rOCCI
 <OL>
 <LI>Use your browser to connect to the rOCCI server port, asking for the OCCI model (<code>/-/</code>):
  https://rocci-server.example.com:11443/-/
+You should receive a rendering of the current model. For instance, for fresh OpenNebula, the models 
 </LI>
 <LI>Use a command-line client to get the OCCI model:
  curl --insecure -u 'rocci:<edited>' https://`hostname -f`:11443/-/
