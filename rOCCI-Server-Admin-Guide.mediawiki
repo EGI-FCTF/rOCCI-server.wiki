@@ -244,6 +244,7 @@ You should receive a text rendering of the OCCI model, looking approximately lik
 '''Fig.&nbsp;5:''' Example model listing in the command line
 </OL>
 
+If you are able to get the model either way, your setup works. ''Note'' that this does not constitute a functionality test. It does not check for errors in either product, but it confirms that all components in your client ⇄ rOCCI-server ⇄ Cloud Manager chain are up and configured properly.
 
 == Monitoring Probes ==
 
