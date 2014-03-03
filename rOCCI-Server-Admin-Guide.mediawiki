@@ -243,7 +243,7 @@ and
 ''Note: In case your rOCCI-server is not collocated with OpenNebula, these both need to point to the rOCCI-server. A different attribute is used to indicate the OpenNebula server.''
 </LI>
 </OL>
-<LI>[''Optional''] Activate GridSite in you VirtualHost's configuration file. Add the following directives:
+<LI>[''Optional''] Activate GridSite in you Virtual Host's configuration file&mdash;<code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively. Add the following directives:
  ## variables (and is needed for gridsite-admin.cgi to work.)
  GridSiteEnvs on
  
