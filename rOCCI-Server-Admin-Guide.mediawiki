@@ -199,6 +199,8 @@ rOCCI-server packages are currently not available, but they will become availabl
 -->
 |
  rpm -ivh http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
+ yum install -y yum-priorities
+ rpm -ivh http://repository.egi.eu/sw/production/umd/3/sl5/x86_64/updates/umd-release-3.0.0.el5.noarch.rpm
  yum install -y gridsite
 |-
 |''Tested in Debian 7 Wheezy''
