@@ -283,15 +283,15 @@ and
 </OL>
 </LI>
 <LI>[''Optional''] Make sure your ''VOMS'' settings are present in <code>/etc/vomses</code></LI>
-<LI>Reload WebServer configuration:
+<LI>Restart the WebServer:
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |
- service apache2 reload
+ service apache2 restart
 |
- service httpd reload
+ service httpd restart
 |-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
