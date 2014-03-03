@@ -282,7 +282,7 @@ There are several simple tests you may perform to check you have installed rOCCI
  oneuser chgrp rocci oneadmin
  exit
 </LI>
-<LI>Try accessing your cloud manager through the rOCCI-server
+<LI>Try accessing your cloud manager through the rOCCI-server in ''either'' of the following ways
 <OL>
 <LI>Use your browser to connect to the rOCCI server port, asking for the OCCI model (<code>/-/</code>):
  https://rocci-server.example.com:11443/-/
