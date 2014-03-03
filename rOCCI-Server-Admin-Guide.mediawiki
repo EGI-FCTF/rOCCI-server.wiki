@@ -143,7 +143,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  a2ensite occi-ssl
  service apache2 restart
 |
- if &#91; "$(whoami)" &#61;&#61; "rocci" &#93;; then exit; fi
+ if &#91; "$(whoami)" &#61; "rocci" &#93;; then exit; fi
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl\
  /etc/httpd/conf.d/occi-ssl.conf
  echo Listen 11443 >> /etc/httpd/conf/httpd.conf
