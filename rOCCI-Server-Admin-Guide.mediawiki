@@ -378,6 +378,7 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 -->
  curl --insecure -u 'roccitest:<actual_password_edited_out>' https://$(hostname -f):11443/-/
 </LI>
+</OL>
 <LI>X.509 Authentication
 <OL>
 <LI>Create a test account in OpenNebula:
