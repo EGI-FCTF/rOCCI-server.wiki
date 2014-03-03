@@ -208,14 +208,14 @@ and
 
 === Dummy Backend ===
 
-The Dummy backend is intended for testing purposes only. It is enabled by default, you do not need to make any changes to use it.
+The Dummy backend is intended for testing purposes only. It is enabled by default, but you still need to make a few adjustments to use it. Edit file <code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively.
 <OL>
 <LI>Server name attributes must be set to the rOCCI server's ''fully qualified domain name''. Set <code>ROCCI_SERVER_HOSTNAME</code> and <code>ServerName</code> accordingly:
  ServerName                           rocci-server.example.com
 and
  SetEnv ROCCI_SERVER_HOSTNAME         rocci-server.example.com
 </LI>
-<LI>If you have been using a different backend previously, and wish to revert to ''dummy'', edit file <code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively, and change attribute <code>ROCCI_SERVER_BACKEND</code> to <code>dummy</code> as shown:
+<LI>If you have been using a different backend previously, and wish to revert to ''dummy'', change attribute <code>ROCCI_SERVER_BACKEND</code> to <code>dummy</code> as shown:
  SetEnv ROCCI_SERVER_BACKEND          dummy
 </LI>
 </OL>
