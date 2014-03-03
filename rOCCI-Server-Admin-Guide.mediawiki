@@ -276,6 +276,14 @@ Choose whichever port you want, but keep the setting aligned across all three lo
 There are several simple tests you may perform to check you have installed rOCCI-server correctly. Try any of these:
 
 <OL>
+<LI>Create a test account in OpenNebula:
+ su - oneadmin
+ oneuser create roccitest '<actual_password_edited_out>'
+ oneuser chgrp rocci oneadmin
+ exit
+</LI>
+<OL>
+<LI>
 <LI>Use your browser to connect to the rOCCI server port, asking for the OCCI model (<code>/-/</code>):
  https://rocci-server.example.com:11443/-/
 You should receive a rendering of the current model. For instance, for fresh OpenNebula, an example of a correct model listing is shown in Figure&nbsp;4:
@@ -288,6 +296,8 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 You should receive a text rendering of the OCCI model, looking approximately like the following:
 [[img/rOCCI-server-model-listing-txt-example.png|alt=Model listing example -- command line]]<BR>
 '''Fig.&nbsp;5:''' Example model listing in the command line
+</OL>
+</LI>
 </OL>
 
 If you are able to get the model either way, your setup works. ''Note'' that this does not constitute a functionality test. It does not check for errors in either product, but it confirms that all components in your client ⇄ rOCCI-server ⇄ Cloud Manager chain are up and configured properly.
