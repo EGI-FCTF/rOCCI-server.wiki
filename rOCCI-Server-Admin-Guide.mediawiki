@@ -243,21 +243,6 @@ and
 ''Note: In case your rOCCI-server is not collocated with OpenNebula, these both need to point to the rOCCI-server. A different attribute is used to indicate the OpenNebula server.''
 </LI>
 </OL>
-<LI>Reload WebServer configuration:
-{|
-! APT-based distributions (Debian, Ubuntu, &hellip;)
-! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
-|-
-|
- service apache2 reload
-|
- service httpd reload
-|-
-|''Tested in Debian 7 Wheezy''
-|''Tested in SL 6.5 Carbon''
-|}
-</LI>
-</LI>
 <LI>[''Optional''] Activate GridSite in you VirtualHost's configuration file. Add the following directives:
  ## variables (and is needed for gridsite-admin.cgi to work.)
  GridSiteEnvs on
@@ -274,6 +259,21 @@ and
  GridSiteMethods ""
 And change the value of the <code>SSLVerifyClient</code> attribute to <code>require</code>
  SSLVerifyClient require
+</LI>
+<LI>Reload WebServer configuration:
+{|
+! APT-based distributions (Debian, Ubuntu, &hellip;)
+! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
+|-
+|
+ service apache2 reload
+|
+ service httpd reload
+|-
+|''Tested in Debian 7 Wheezy''
+|''Tested in SL 6.5 Carbon''
+|}
+</LI>
 </LI>
 </OL>
 
