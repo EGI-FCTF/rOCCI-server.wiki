@@ -228,7 +228,7 @@ and
 In case you have installed rOCCI-server from source, you can also obtain updates that way. To update, do the following:
  cd /opt/rOCCI-server
  git pull
- bundle update
+ bundle install --deployment
 
 == Changing Default Configuration ==
 
