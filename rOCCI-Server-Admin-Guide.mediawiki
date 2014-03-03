@@ -162,9 +162,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
 |}
-<LI>''[Optional]'' As long as your site is a part of the EGI [http://www.egi.eu/infrastructure/cloud/ Federated Cloud infrastructure], or another infrastructure relying on Virtual Organization Management Services (VOMS), you also need to install the [http://egee.cesnet.cz/cvsweb/SEC/GridSite_Install.pdf  '''GridSite''' module for Apache]. Follow these steps:
-<OL>
-<LI>Choose repository to install from. GridSite '''''is''''' available from standard distribution repositories (EPEL, Debian) but not always in its most recent versions. EGI's UMD repository may be a better source, especially if you are a part of EGI.
+<LI>''[Optional]'' As long as your site is a part of the EGI [http://www.egi.eu/infrastructure/cloud/ Federated Cloud infrastructure], or another infrastructure relying on Virtual Organization Management Services (VOMS), you also need to install the [http://egee.cesnet.cz/cvsweb/SEC/GridSite_Install.pdf  '''GridSite''' module for Apache]. Choose repository to install from. GridSite '''''is''''' available from standard distribution repositories (EPEL, Debian) but not always in its most recent versions. EGI's UMD repository may be a better source, especially if you are a part of EGI.
 <OL>
 <LI>Installing from standard distro repositories:
 {|
@@ -207,27 +205,6 @@ UMD is currently only available for [http://repository.egi.eu/category/umd_relea
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
 |}
-</LI>
-</OL>
-</LI>
-<LI>Activate GridSite in you VirtualHost's configuration file. Add the following directives:
- ## variables (and is needed for gridsite-admin.cgi to work.)
- GridSiteEnvs on
- 
- ## Nice GridSite directory listings (without truncating file names!)
- GridSiteIndexes off
- 
- ## If this is greater than zero, we will accept GSI Proxies for clients
- ## (full client certificates - eg inside web browsers - are always ok)
- GridSiteGSIProxyLimit 4
- 
- ## This directive allows authorized people to write/delete files
- ## from non-browser clients - eg with htcp(1)
- GridSiteMethods ""
-And change the value of the <code>SSLVerifyClient</code> attribute to <code>require</code>
- SSLVerifyClient require
-
-
 </LI>
 </OL>
 </LI>
@@ -280,6 +257,23 @@ and
 |''Tested in SL 6.5 Carbon''
 |}
 </LI>
+</LI>
+<LI>[''Optional''] Activate GridSite in you VirtualHost's configuration file. Add the following directives:
+ ## variables (and is needed for gridsite-admin.cgi to work.)
+ GridSiteEnvs on
+ 
+ ## Nice GridSite directory listings (without truncating file names!)
+ GridSiteIndexes off
+ 
+ ## If this is greater than zero, we will accept GSI Proxies for clients
+ ## (full client certificates - eg inside web browsers - are always ok)
+ GridSiteGSIProxyLimit 4
+ 
+ ## This directive allows authorized people to write/delete files
+ ## from non-browser clients - eg with htcp(1)
+ GridSiteMethods ""
+And change the value of the <code>SSLVerifyClient</code> attribute to <code>require</code>
+ SSLVerifyClient require
 </LI>
 </OL>
 
