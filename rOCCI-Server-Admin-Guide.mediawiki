@@ -148,15 +148,15 @@ rOCCI-server packages are currently not available, but they will become availabl
  /etc/httpd/conf.d/occi-ssl.conf
  echo Listen 11443 >> /etc/httpd/conf/httpd.conf
  cp /opt/rOCCI-server/passenger.load /etc/httpd/conf.d/passenger.conf
- 
+At this point you need to deal with SELinux. Although disabling it altogether is not recommended, it was the only way the authors were demonstrably able to make rOCCI-server accessible. Contributions are welcome.
+<!--
  # Allow passenger in SELinux
  chcon -R -h -t httpd_sys_script_exec_t $(head -n 1 /etc/httpd/conf.d/passenger.conf &#124; awk '{ print $3 }')
  # Allow port 11443 in SELinux
  semanage port -a -t http_port_t -p tcp 11443
  # Temporarily:
  chcon -R -h -t httpd_sys_script_exec_t /opt/rOCCI-server/vendor/bundle/ruby/1.9.1/gems/passenger-4.0.29/buildout/agents/PassengerHelperAgent
-
- 
+-->
  service httpd restart
 |-
 |''Tested in Debian 7 Wheezy''
