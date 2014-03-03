@@ -339,6 +339,8 @@ There are several simple tests you may perform to check you have installed rOCCI
  oneuser chgrp rocci oneadmin
  exit
 </LI>
+<LI>Try accessing your cloud manager through the rOCCI-server in the following way:
+<!--
 <LI>Try accessing your cloud manager through the rOCCI-server in ''either'' of the following ways
 <OL>
 <LI>Use your browser to connect to the rOCCI server port, asking for the OCCI model (<code>/-/</code>):
@@ -349,12 +351,13 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 '''Fig.&nbsp;4:''' Example model listing in a browser
 </LI>
 <LI>Use a command-line client to get the OCCI model:
+-->
  curl --insecure -u 'roccitest:<actual_password_edited_out>' https://$(hostname -f):11443/-/
 You should receive a text rendering of the OCCI model, looking approximately like the following:
 [[img/rOCCI-server-model-listing-txt-example.png|alt=Model listing example -- command line]]<BR>
 '''Fig.&nbsp;5:''' Example model listing in the command line
-</OL>
-</LI>
+<!--</OL>
+</LI>-->
 </OL>
 
 If you are able to get the model either way, your setup works. ''Note'' that this does not constitute a functionality test. It does not check for errors in either product, but it confirms that all components in your client ⇄ rOCCI-server ⇄ Cloud Manager chain are up and configured properly.
