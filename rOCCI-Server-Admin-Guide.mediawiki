@@ -381,7 +381,8 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 </OL>
 <LI>'''X.509 Authentication'''
 <OL>
-<LI>Create a test account in OpenNebula:
+<LI>Make sure you have rOCCI-server configured to use GridSite and VOMS.</LI>
+<LI>Create a test account in OpenNebula. The DN you use, naturally, must be registered with VOMS:
  su - oneadmin
  oneuser create roccix509 '<your certificate DN>' --driver x509
  exit
