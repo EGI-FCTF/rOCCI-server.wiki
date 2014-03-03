@@ -262,8 +262,7 @@ and
 </LI>
 <LI>[''Optional''] Activate GridSite in you Virtual Host's configuration file&mdash;<code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively.
 <OL>
-<LI>
- Add the following directives:
+<LI>Add the following directives:
  ## variables (and is needed for gridsite-admin.cgi to work.)
  GridSiteEnvs on 
  ## Nice GridSite directory listings (without truncating file names!)
