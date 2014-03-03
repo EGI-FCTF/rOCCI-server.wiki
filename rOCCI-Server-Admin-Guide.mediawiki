@@ -292,7 +292,7 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 '''Fig.&nbsp;4:''' Example model listing in a browser
 </LI>
 <LI>Use a command-line client to get the OCCI model:
- curl --insecure -u 'rocci:<actual_password_edited_out>' https://$(hostname -f):11443/-/
+ curl --insecure -u 'roccitest:<actual_password_edited_out>' https://$(hostname -f):11443/-/
 You should receive a text rendering of the OCCI model, looking approximately like the following:
 [[img/rOCCI-server-model-listing-txt-example.png|alt=Model listing example -- command line]]<BR>
 '''Fig.&nbsp;5:''' Example model listing in the command line
