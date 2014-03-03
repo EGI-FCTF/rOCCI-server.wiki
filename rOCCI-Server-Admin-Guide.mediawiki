@@ -282,8 +282,8 @@ There are several simple tests you may perform to check you have installed rOCCI
  oneuser chgrp rocci oneadmin
  exit
 </LI>
+<LI>Try accessing your cloud manager through the rOCCI-server
 <OL>
-<LI>
 <LI>Use your browser to connect to the rOCCI server port, asking for the OCCI model (<code>/-/</code>):
  https://rocci-server.example.com:11443/-/
 You should receive a rendering of the current model. For instance, for fresh OpenNebula, an example of a correct model listing is shown in Figure&nbsp;4:
