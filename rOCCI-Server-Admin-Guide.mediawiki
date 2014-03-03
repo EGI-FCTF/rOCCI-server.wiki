@@ -260,6 +260,7 @@ and
 And change the value of the <code>SSLVerifyClient</code> attribute to <code>require</code>
  SSLVerifyClient require
 </LI>
+<LI>[''Optional''] Make sure your ''VOMS'' settings are present in <code>/etc/vomses</code></LI>
 <LI>Reload WebServer configuration:
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
