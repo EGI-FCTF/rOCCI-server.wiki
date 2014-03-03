@@ -245,15 +245,12 @@ and
 </OL>
 <LI>[''Optional''] Activate GridSite in you Virtual Host's configuration file&mdash;<code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively. Add the following directives:
  ## variables (and is needed for gridsite-admin.cgi to work.)
- GridSiteEnvs on
- 
+ GridSiteEnvs on 
  ## Nice GridSite directory listings (without truncating file names!)
- GridSiteIndexes off
- 
+ GridSiteIndexes off 
  ## If this is greater than zero, we will accept GSI Proxies for clients
  ## (full client certificates - eg inside web browsers - are always ok)
- GridSiteGSIProxyLimit 4
- 
+ GridSiteGSIProxyLimit 4 
  ## This directive allows authorized people to write/delete files
  ## from non-browser clients - eg with htcp(1)
  GridSiteMethods ""
