@@ -187,6 +187,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |
+<!--
  wget http://repository.egi.eu/sw/production/umd/UMD-DEB-PGP-KEY -O /tmp/umd.key
  apt-key add /tmp/umd.key
  wget https://dist.eugridpma.info/distribution/igtf/current/GPG-KEY-EUGridPMA-RPM-3 -O /tmp/IGTF.key
@@ -195,6 +196,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  dpkg -i umd-release-3.0.0_all.deb
  apt-get update
  apt-get install -y gridsite
+-->
 |
  rpm -ivh http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
  yum install -y gridsite
