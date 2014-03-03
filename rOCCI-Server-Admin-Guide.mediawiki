@@ -120,7 +120,7 @@ rOCCI-server packages are currently not available, but they will become availabl
  git checkout master
 </LI>
 <LI>Install Ruby dependencies
- bundle install
+ bundle install --deployment
 </LI>
 <LI>Install Passenger Apache module.
  bundle exec passenger-install-apache2-module --auto
@@ -195,6 +195,12 @@ The OpenNebula backend is bundled with rOCCI-server. Follow these steps to confi
 </LI>
 <LI>attribute <code>ROCCI_SERVER_ONE_PASSWD</code> must be set to give the password for the <code>rocci</code> user set up in the previous step:
  SetEnv ROCCI_SERVER_ONE_PASSWD       <actual_password_edited_out>
+</LI>
+<LI>Server name attributes must be set to the rOCCI server's ''fully qualified domain name''. Set <code>ROCCI_SERVER_HOSTNAME</code> and <code>ServerName</code> accordingly:
+ ServerName                           rocci-server.example.com
+and
+ SetEnv ROCCI_SERVER_HOSTNAME         rocci-server.example.com
+''Note: In case your rOCCI-server is not collocated with OpenNebula, these both need to point to the rOCCI-server. A different attribute is used to indicate the OpenNebula server.''
 </LI>
 </OL>
 </LI>
