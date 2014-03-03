@@ -210,6 +210,25 @@ UMD is currently only available for [http://repository.egi.eu/category/umd_relea
 </LI>
 </OL>
 </LI>
+<LI>Activate GridSite in you VirtualHost's configuration file. Add the following directives:
+ ## variables (and is needed for gridsite-admin.cgi to work.)
+ GridSiteEnvs on
+ 
+ ## Nice GridSite directory listings (without truncating file names!)
+ GridSiteIndexes off
+ 
+ ## If this is greater than zero, we will accept GSI Proxies for clients
+ ## (full client certificates - eg inside web browsers - are always ok)
+ GridSiteGSIProxyLimit 4
+ 
+ ## This directive allows authorized people to write/delete files
+ ## from non-browser clients - eg with htcp(1)
+ GridSiteMethods ""
+And change the value of the <code>SSLVerifyClient</code> attribute to <code>require</code>
+ SSLVerifyClient require
+
+
+</LI>
 </OL>
 </LI>
 </OL>
