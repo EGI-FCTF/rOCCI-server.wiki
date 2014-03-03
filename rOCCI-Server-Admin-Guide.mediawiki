@@ -243,6 +243,23 @@ and
 ''Note: In case your rOCCI-server is not collocated with OpenNebula, these both need to point to the rOCCI-server. A different attribute is used to indicate the OpenNebula server.''
 </LI>
 </OL>
+<LI>Make Sure <code>mod_gridsite</code> is loaded when WebServer starts:
+{|
+! APT-based distributions (Debian, Ubuntu, &hellip;)
+! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
+|-
+|
+ cp /opt/rOCCI-server/examples/etc/apache2/mods-available/zgridsite.load\
+ /etc/apache2/mods-available/
+ a2enmod zgridsite
+|
+ cp cp /opt/rOCCI-server/examples/etc/apache2/mods-available/zgridsite.load\
+ /etc/httpd/conf.d/zgridsite.conf
+|-
+|''Tested in Debian 7 Wheezy''
+|''Tested in SL 6.5 Carbon''
+|}
+</LI>
 <LI>[''Optional''] Activate GridSite in you Virtual Host's configuration file&mdash;<code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively. Add the following directives:
  ## variables (and is needed for gridsite-admin.cgi to work.)
  GridSiteEnvs on 
