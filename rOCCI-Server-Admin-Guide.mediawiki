@@ -355,7 +355,7 @@ You should receive a rendering of the current model. For instance, for fresh Ope
  curl --insecure -u 'roccitest:<actual_password_edited_out>' https://$(hostname -f):11443/-/
 You should receive a text rendering of the OCCI model, looking approximately like the following:
 [[img/rOCCI-server-model-listing-txt-example.png|alt=Model listing example -- command line]]<BR>
-'''Fig.&nbsp;5:''' Example model listing in the command line
+'''Fig.&nbsp;4:''' Example model listing in the command line
 <!--</OL>
 </LI>-->
 </OL>
