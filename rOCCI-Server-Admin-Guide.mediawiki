@@ -260,7 +260,10 @@ and
 |''Tested in SL 6.5 Carbon''
 |}
 </LI>
-<LI>[''Optional''] Activate GridSite in you Virtual Host's configuration file&mdash;<code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively. Add the following directives:
+<LI>[''Optional''] Activate GridSite in you Virtual Host's configuration file&mdash;<code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively.
+<OL>
+<LI>
+ Add the following directives:
  ## variables (and is needed for gridsite-admin.cgi to work.)
  GridSiteEnvs on 
  ## Nice GridSite directory listings (without truncating file names!)
@@ -271,8 +274,14 @@ and
  ## This directive allows authorized people to write/delete files
  ## from non-browser clients - eg with htcp(1)
  GridSiteMethods ""
-And change the value of the <code>SSLVerifyClient</code> attribute to <code>require</code>
+</LI>
+<LI>And change the value of the <code>SSLVerifyClient</code> attribute to <code>require</code>
  SSLVerifyClient require
+</LI>
+<LI>Extend <code>SSLOptions</code> attribute with option <code>ExportCertData</code>:
+ SSLOptions +StdEnvVars +ExportCertData
+</LI>
+</OL>
 </LI>
 <LI>[''Optional''] Make sure your ''VOMS'' settings are present in <code>/etc/vomses</code></LI>
 <LI>Reload WebServer configuration:
