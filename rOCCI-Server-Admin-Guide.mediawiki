@@ -187,6 +187,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |
+UMD is currently only available for [http://repository.egi.eu/category/umd_releases/distribution/umd-3/ Debian&nbsp;6 Squeeze]. If you cannot use the current GridSite version in Wheezy, and want a new one, contact [https://github.com/CESNET/gridsite/issues GridSite developers].
 <!--
  wget http://repository.egi.eu/sw/production/umd/UMD-DEB-PGP-KEY -O /tmp/umd.key
  apt-key add /tmp/umd.key
