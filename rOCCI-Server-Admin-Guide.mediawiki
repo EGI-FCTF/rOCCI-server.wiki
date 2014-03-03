@@ -387,7 +387,7 @@ You should receive a rendering of the current model. For instance, for fresh Ope
  oneuser create roccix509 '<your certificate DN>' --driver x509
  exit
 </LI>
-<LI>Try accessing your cloud manager through the rOCCI-server for instance in the following way:
+<LI>Try accessing your cloud manager through the rOCCI-server, for instance in the following way:
  curl --cert <your certificate file> --key <your key file> --capath <path to your CA directory> https://$(hostname -f):11443/-/
 </LI>
 </OL>
