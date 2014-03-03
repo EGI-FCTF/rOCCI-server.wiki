@@ -361,7 +361,6 @@ There are simple tests you can perform to check you have installed rOCCI-server 
 <LI>Create a test account in OpenNebula:
  su - oneadmin
  oneuser create roccitest '<actual_password_edited_out>'
- oneuser chgrp rocci oneadmin
  exit
 </LI>
 <LI>Try accessing your cloud manager through the rOCCI-server in the following way:
@@ -380,6 +379,16 @@ You should receive a rendering of the current model. For instance, for fresh Ope
  curl --insecure -u 'roccitest:<actual_password_edited_out>' https://$(hostname -f):11443/-/
 </LI>
 <LI>X.509 Authentication
+<OL>
+<LI>Create a test account in OpenNebula:
+ su - oneadmin
+ oneuser create roccix509 '<your certificate DN>' --driver x509
+ exit
+</LI>
+<LI>Try accessing your cloud manager through the rOCCI-server in the following way:
+ curl  https://$(hostname -f):11443/-/
+</LI>
+</OL>
 </LI>
 </UL>
 You should receive a text rendering of the OCCI model, looking approximately like the following:
