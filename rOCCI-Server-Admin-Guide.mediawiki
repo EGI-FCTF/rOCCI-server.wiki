@@ -243,7 +243,7 @@ and
 ''Note: In case your rOCCI-server is not collocated with OpenNebula, these both need to point to the rOCCI-server. A different attribute is used to indicate the OpenNebula server.''
 </LI>
 </OL>
-<LI>Make Sure <code>mod_gridsite</code> is loaded when WebServer starts:
+<LI>[''Optional''] Make Sure <code>mod_gridsite</code> is loaded when WebServer starts:
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
