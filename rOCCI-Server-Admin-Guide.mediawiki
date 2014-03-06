@@ -300,6 +300,53 @@ and
 </LI>
 </OL>
 
+<!--
+Autorizace 
+
+
+Volba strategií. Je-li jich více, prochází se jako chain, na pořadí záleží.
+
+
+Co autentizační modul umí se pozná v konfigurácích: https://github.com/arax/rOCCI-server/blob/master/etc/authn_strategies/voms/production.yml
+https://github.com/arax/rOCCI-server/blob/master/etc/authn_strategies/keystone/production.yml
+
+
+
+Identita skončí v rOCCI-severu
+
+
+
+Na FedCloud Wiki je návod na integraci Peruna
+
+https://github.com/EGI-FCTF/fctf-perun
+
+
+
+
+Bude autocreate
+
+
+
+Strategies:
+basic	name/pwd
+x509	ON dostane DN
+voms	ON dostane DN a heslo
+keystone
+dummy
+
+
+
+
+Drivery:
+basic
+x509
+
+
+pass-through authentication (basic) (x509)
+
+
+-->
+
 === Dummy Backend ===
 
 The Dummy backend is intended for testing purposes only. It is enabled by default, but you still need to make a few adjustments to use it. Edit file <code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively.
