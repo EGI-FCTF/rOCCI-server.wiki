@@ -198,8 +198,8 @@ UMD is currently only available for [http://repository.egi.eu/category/umd_relea
 -->
 |
  rpm -ivh http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
- yum install -y yum-priorities
- rpm -ivh wget http://repository.egi.eu/sw/production/umd/3/sl6/x86_64/base/umd-release-3.0.0-1.el6.noarch.rpm
+ yum install -y yum-priorities yum-protectbase
+ rpm -ivh http://emisoft.web.cern.ch/emisoft/dist/EMI/3/sl6/x86_64/base/emi-release-3.0.0-2.el6.noarch.rpm
  yum install -y gridsite
 |-
 |''Tested in Debian 7 Wheezy''
