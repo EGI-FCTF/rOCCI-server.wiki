@@ -249,11 +249,11 @@ and
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |
- cp /opt/rOCCI-server/examples/etc/apache2/mods-available/zgridsite.load \
+ cp -n /opt/rOCCI-server/examples/etc/apache2/mods-available/zgridsite.load \
  /etc/apache2/mods-available/
  a2enmod zgridsite
 |
- cp /opt/rOCCI-server/examples/etc/apache2/mods-available/zgridsite.load \
+ cp -n /opt/rOCCI-server/examples/etc/apache2/mods-available/zgridsite.load \
  /etc/httpd/conf.d/zgridsite.conf
 |-
 |''Tested in Debian 7 Wheezy''
