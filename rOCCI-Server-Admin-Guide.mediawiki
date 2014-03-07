@@ -345,10 +345,10 @@ Basically, there are three ways of maintaining user identities, at least conside
 | you maintain user accounts manually, incl. setting all details and choosing authentication drivers for each account. To do that use your Cloud Manager's built-in user management tools, e.g., the <code>oneuser</code> utility for OpenNebula.
 |-
 |'''Perun'''
-| EGI Federate Cloud and other infrastructures use [https://github.com/EGI-FCTF/fctf-perun Perun] to maintain user accounts. If you are a member of the EGI infrastructure, you should use it. If not, you are welcome to consider it.
+| EGI Federated Cloud and other infrastructures use [https://github.com/EGI-FCTF/fctf-perun Perun] to maintain user accounts. If you are an EGI member, you should use it. If not, you are welcome to consider it.
 |-
 |'''Autocreation'''
-| rOCCI-server provides a facility to automatically create accounts for newly arriving users. This does not necessarily mean that everybody will be allowed access, there is a validation layer that allows you to set policies that allow only users with certificates, users from given VOs, with given roles, etc. However, using autocreation is generally not advisable as it can only create accounts. There is no way to block, delete accounts, etc.
+| rOCCI-server provides a facility to automatically create accounts for newly arriving users. This does not necessarily mean that everybody will be allowed access; there is a validation layer that allows you to set policies that allow only users with certificates, users from given VOs, with given roles, etc. However, using autocreation is generally not advisable as it can only create accounts. There is no automated way to block, delete accounts, etc.
 |}
 
 ==== Authentication Drivers in OpenNebula ====
@@ -356,10 +356,12 @@ Basically, there are three ways of maintaining user identities, at least conside
 OpenNebula Supports two kinds of authentication drivers for general users:
 
 {|
-|<code>basic</code>|The user will be using a user name and password to authenticate. Both are maintained in OpenNebula
+|<code>basic</code><BR>(default)
+|The user will be using a user name and password to authenticate. Both are maintained in OpenNebula.
 |-
-|<code>x509</code>|The user will be using a certificate to authenticate, possibly with VOMS extensions. OpenNebula stores the user's DN together with VOMS extensions, if provided.<BR>
-''Note: Your certificate/proxy must contain the same extensions every time you connect. Otherwise you won't be recognized and authentication will fail. On the other hand, you can possess multiple accounts mapped to the same DN but distinguished by VO.''
+|<code>x509</code>
+|The user will be using a certificate or proxy certificate to authenticate, possibly with VOMS extensions. OpenNebula stores the user's DN together with VOMS extensions, if provided.<BR>
+''Note: Your certificate/proxy must contain the same extensions every time you connect. Otherwise you won't be recognized as the same user and authentication will fail. On the other hand, you can possess multiple accounts mapped to the same DN but distinguished by VO.''
 |}
 
 
