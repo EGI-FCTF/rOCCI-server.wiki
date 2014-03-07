@@ -465,7 +465,7 @@ If you are able to get the model either way, your setup works. ''Note'' that thi
 
 == Monitoring Probes ==
 
-There are currently no monitoring (e.g., Nagios) probes available for the rOCCI-server. They may be published at a later date.
+Nagios probes for rOCCI server are available as &Alpha;. Documentation will be made available on release.
 
 = Troubleshooting =
 
