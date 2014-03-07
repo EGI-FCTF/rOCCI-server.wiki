@@ -331,6 +331,21 @@ and
 
 == Configuring Access ==
 
+With your OCCI chain in place, you need to decide on maintaining user identities on the Cloud Manager side, and on the methods of authentication your users will be allowed/required to use.
+
+=== Maintaining User Identities ===
+
+rOCCI-server itself provides only pass-through authentication, i.e., it neither stores not checks user identities, but rather accepts your authentication information, augments it if necessary, depending on your strategy of choice, and passes it along to the cloud manager for the final authentication decision. This means that you need to maintain user identities within your Cloud Manager, e.g., Open Nebula.
+
+Basically, there are three ways of maintaining user identities, at least considering an rOCCI-server in combination with OpenNebula:
+<OL>
+<LI>'''Manual'''&mdash;you maintain user accounts manually, incl. setting all details and choosing authentication drivers for each account. To do that use your Cloud Manager's built-in user management tools, e.g., the <code>oneuser</code> utility for OpenNebula.</LI>
+<LI>'''Perun'''&mdash;EGI Federate Cloud and other infrastructures use [https://github.com/EGI-FCTF/fctf-perun Perun] to maintain user accounts. If you are a member of the EGI infrastructure, you should use it. If not, you are welcome to consider it.</LI>
+<LI>'''Autocreation'''&mdash;rOCCI-server provides a facility to automatically create accounts for newly arriving users. This does not necessarily mean that everybody will be allowed access, there is a validation layer that allows you to set policies that allow only users with certificates, users from given VOs, with given roles, etc. However, using autocreation is generally not advisable as it can only create accounts. There is no way to block, delete accounts, etc.
+</OL>
+
+=== Choosing Authentication Strategies ===
+
 <!--
 Autorizace 
 
