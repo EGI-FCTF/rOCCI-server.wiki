@@ -425,7 +425,7 @@ You should receive a rendering of the current model. For instance, for fresh Ope
  curl --insecure -u 'roccitest:<actual_password_edited_out>' https://$(hostname -f):11443/-/
 </LI>
 </OL>
-=== X.509 Authentication''' ====
+=== X.509 Authentication ====
 <OL>
 <LI>Make sure you have rOCCI-server configured to use GridSite and VOMS.</LI>
 <LI>Create a test account in OpenNebula. The DN you use, naturally, must be registered with VOMS:
