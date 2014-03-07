@@ -395,7 +395,7 @@ The following authentication strategies are currently supported by the rOCCI-ser
 ! <code>voms</code>
 | Authentication based on x509 certificate proxies with VOMS extensions
 |-
-!- <code>keystone</code>
+! <code>keystone</code>
 | Authentication based on keystone tokens
 |-
 ! <code>dummy</code>
