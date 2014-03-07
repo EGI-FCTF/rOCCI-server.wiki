@@ -440,13 +440,13 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 ! Distributions with NSS SSL (Scientific Linux ≥ 6, CentOS, &hellip;) 
 |-
 |
- curl --cert <your certificate file> \
- --key <your key file> \
- --capath <path to your CA directory> \
+ curl --cert &lt;your certificate file&gt; \
+ --key &lt;your key file&gt; \
+ --capath &lt;path to your CA directory&gt; \
  https://$(hostname -f):11443/-/
 |
- pk12util -i <your certificate in PKCS12> -d sql:/etc/pki/nssdb
- curl --capath <path to your CA directory> \
+ pk12util -i &lt;your certificate in PKCS12&gt; -d sql:/etc/pki/nssdb
+ curl --capath &lt;path to your CA directory&gt; \
  https://$(hostname -f):11443/-/
 |-
 |''Tested in Debian 7 Wheezy''
