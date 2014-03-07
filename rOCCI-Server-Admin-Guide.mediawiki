@@ -70,7 +70,7 @@ rOCCI-server packages are currently not available, but they will become availabl
 |''Tested in SL 6.5 Carbon''
 |}
 </LI>
-<LI>If you plan to access rOCCI-server  through Passenger/apache (recommended), continue by installing and configuring the Apache Web Server. '''Make sure''' the host certificate and key are already in place where <code>mod_ssl</code> expects them!
+<LI>If you plan to access rOCCI-server  through Passenger/apache (recommended), continue by installing and configuring the Apache Web Server. '''Make sure''' the host certificate and key are already in place where <code>mod_ssl</code> expects them and that the certificate is readable to the <code>apache</code> account!
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
