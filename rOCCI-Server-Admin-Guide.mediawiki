@@ -368,7 +368,7 @@ OpenNebula Supports two kinds of authentication drivers for general users:
 
 === Choosing Authentication Strategies ===
 
-rOCCI-server supports multiple authentication strategies. You can decide which ones will be used in your deployment, and in what order they will be tried when a user tries to connect.
+rOCCI-server supports multiple authentication strategies. You can decide which ones will be used in your deployment, and in what order they will be attempted when a user tries to connect.
 
 ==== Essential Settings ====
 
