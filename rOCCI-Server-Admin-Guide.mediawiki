@@ -435,8 +435,8 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 </LI>
 <LI>Try accessing your cloud manager through the rOCCI-server, for instance in the following way:
 {|
-! Distributions with OpenSSL (Debian, Ubuntu, &hellip;)
-! Distributions with NSS SSL (Scientific Linux ≥ 6, CentOS, &hellip;) 
+! Distributions with OpenSSL (Debian,&nbsp;Ubuntu,&nbsp;&hellip;)
+! Distributions with NSS SSL (Scientific Linux ≥ 6, CentOS,&nbsp;&hellip;) 
 |-
 |
  curl --cert &lt;your certificate file&gt; \
