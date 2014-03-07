@@ -407,7 +407,7 @@ The following authentication strategies are currently supported by the rOCCI-ser
 ==== Fine-Tuning Authentication Strategy Settings ====
 
 Specific behaviour of authN strategies is controlled trhough settings in strategy configuration files:
- /opt/rOCCI-server/etc/authn_strategies/basic/production.yml
+ /opt/rOCCI-server/etc/authn_strategies/*/production.yml
 Caution is recommended. Use for inspiration rather than modification.
 
 <!--
