@@ -383,51 +383,28 @@ An authentication attempt for each strategy can have three outcomes:
 |Authentication strategy failed due to auth. details being invalid. For instance, the <code>basic</code> strategy failed but there was no user name and password supplied in the first place. In that case authentication continues with the next strategy.
 |}
 
+The following authentication strategies are currently supported by the rOCCI-server:
+
+{|
+! <code>basic</code>
+| Basic name/password authentication
+|-
+! <code>x509</code>
+| Authentication based on x509 certificates
+|-
+! <code>voms</code>
+| Authentication based on x509 certificate proxies with VOMS extensions
+|-
+!- <code>keystone</code>
+| Authentication based on keystone tokens
+|-
+! <code>dummy</code>
+| For testing only, authentication based on arbitrary, locally specified rules
+|}
+
 <!--
-Autorizace 
-
-
-Volba strategií. Je-li jich více, prochází se jako chain, na pořadí záleží.
-
-
 Co autentizační modul umí se pozná v konfigurácích: https://github.com/arax/rOCCI-server/blob/master/etc/authn_strategies/voms/production.yml
 https://github.com/arax/rOCCI-server/blob/master/etc/authn_strategies/keystone/production.yml
-
-
-
-Identita skončí v rOCCI-severu
-
-
-
-Na FedCloud Wiki je návod na integraci Peruna
-
-https://github.com/EGI-FCTF/fctf-perun
-
-
-
-
-Bude autocreate
-
-
-
-Strategies:
-basic	name/pwd
-x509	ON dostane DN
-voms	ON dostane DN a heslo
-keystone
-dummy
-
-
-
-
-Drivery:
-basic
-x509
-
-
-pass-through authentication (basic) (x509)
-
-
 -->
 
 
