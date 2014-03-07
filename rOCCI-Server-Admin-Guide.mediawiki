@@ -232,7 +232,7 @@ The OpenNebula backend is bundled with rOCCI-server. Follow these steps to confi
 <OL>
 <LI>attribute <code>ROCCI_SERVER_BACKEND</code> must be set to <code>opennebula</code> as shown:
  SetEnv ROCCI_SERVER_BACKEND          opennebula
-''Note: Do not confuse with attribute <code>ROCCI_SERVER_BACKEND</code>, that has another purpose.''
+''Note: Do not confuse with attribute <code>ROCCI_SERVER_BACKEND</code>; that has another purpose.''
 </LI>
 <LI>attribute <code>ROCCI_SERVER_ONE_PASSWD</code> must be set to give the password for the <code>rocci</code> user set up in the previous step:
  SetEnv ROCCI_SERVER_ONE_PASSWD       <actual_password_edited_out>
@@ -283,7 +283,7 @@ and
 </LI>
 </OL>
 </LI>
-<LI>[''Optional''] Make sure your ''VOMS'' settings are present in <code>/etc/vomses</code></LI>
+<LI>[''Optional''] Make sure your ''VOMS'' settings are present, either in <code>/etc/vomses</code> or as <code>.lsc</code> files in <code>/etc/grid-security/vomsdir</code>.</LI>
 <LI>Restart the WebServer:
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
