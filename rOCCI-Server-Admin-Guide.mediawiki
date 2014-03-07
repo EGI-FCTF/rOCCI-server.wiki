@@ -336,7 +336,7 @@ With your OCCI chain in place, you need to decide on maintaining user identities
 
 === Maintaining User Identities ===
 
-rOCCI-server itself provides only pass-through authentication, i.e., it neither stores not checks user identities, but rather accepts your authentication information, augments it if necessary, depending on your strategy of choice, and passes it along to the cloud manager for the final authentication decision. This means that you need to maintain user identities within your Cloud Manager, e.g., Open Nebula.
+rOCCI-server itself provides only pass-through authentication, i.e., it neither stores nor checks user identities, but rather accepts your authentication information, augments it if necessary, depending on your strategy of choice, and passes it along to the cloud manager for the final authentication decision. This means that you need to maintain user identities within your Cloud Manager, e.g., Open Nebula.
 
 ==== Basic Methods ====
 
