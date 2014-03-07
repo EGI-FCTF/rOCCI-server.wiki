@@ -367,6 +367,22 @@ OpenNebula Supports two kinds of authentication drivers for general users:
 
 === Choosing Authentication Strategies ===
 
+rOCCI-server supports multiple authentication strategies. You can decide which ones will be used in your deployment, and in what order they will be tried when a user tries to connect.
+
+Authentication strategies are set using the <code>ROCCI_SERVER_AUTHN_STRATEGIES</code> attribute in the Virtual Host configuration file <code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively. For instance the following line selects three strategies, which will be attempted left-to-right:
+ SetEnv ROCCI_SERVER_AUTHN_STRATEGIES "voms x509 basic"
+An authentication attempt for each strategy can have three outcomes:
+{|
+|Success
+|User is authenticated, authentication finished.
+|-
+|Failure
+|Authentication details required by the given strategy were valid, but authentication failed. For instance, username and password ''were'' available for the <code>basic</code> strategy but it still failed. In that case authentication fails and no other strategy is attempted.
+|-
+|Invalidity
+|Authentication strategy failed due to auth. details being invalid. For instance, the <code>basic</code> strategy failed but there was no user name and password supplied in the first place. In that case authentication continues with the next strategy.
+|}
+
 <!--
 Autorizace 
 
