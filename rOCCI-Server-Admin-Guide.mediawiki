@@ -480,8 +480,8 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 ! Distributions with NSS SSL (Scientific Linux ≥ 6, CentOS,&nbsp;&hellip;) 
 |-
 |
- curl --cert &lt;your certificate file&gt; \
- --key &lt;your key file&gt; \
+ curl --cert &lt;your certificate PEM file&gt; \
+ --key &lt;your key PEM file&gt; \
  --capath &lt;path to your CA directory&gt; \
  https://$(hostname -f):11443/-/
 |
