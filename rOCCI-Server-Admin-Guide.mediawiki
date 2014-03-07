@@ -283,7 +283,7 @@ and
 </LI>
 </OL>
 </LI>
-<LI>[''Optional''] Make sure your ''VOMS'' settings are present, either in <code>/etc/vomses</code> or as <code>.lsc</code> files in <code>/etc/grid-security/vomsdir</code>.</LI>
+<LI>[''Optional''] Make sure your ''VOMS'' settings are present, either in <code>/etc/vomses</code> or as <code>.lsc</code> files in the <code>/etc/grid-security/vomsdir</code> structure.</LI>
 <LI>Restart the WebServer:
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
