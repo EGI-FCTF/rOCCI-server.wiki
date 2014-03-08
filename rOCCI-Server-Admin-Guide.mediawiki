@@ -58,14 +58,16 @@ Unless there is specific reason to do otherwise, install rOCCI-server instances 
  &gt; /etc/apt/sources.list.d/rocci-wheezy.list
  echo deb-src http://scientific.zcu.cz/repos/rOCCI/debian/ wheezy/ \
  &gt;&gt; /etc/apt/sources.list.d/rocci-wheezy.list
-Install Apache and passenger.
+Install Apache, Passenger, and rOCCI-server. Note that rOCCI-server does not depend on Apache, but if you are planning to use it with Apache, it is convenient to install Apache first. If your forget, you will have to enable rOCCI-server, <code>mod_ssl</code>, and reload Apache manually.
  apt-get update
  apt-get install -y apache2-mpm-worker libapache2-mod-passenger
  apt-get install -y rocci-server
+<!--
 ''Note: If rOCCI-server was for any reason set-up '''before Apache''', these steps must be performed manually:''
  a2enmod ssl
  a2ensite occi-ssl
  service apache2 reload
+-->
 |
 RPM packages are not ready, yet. Install [[rOCCI Server Admin Guide#from source|from source]].
 |-
