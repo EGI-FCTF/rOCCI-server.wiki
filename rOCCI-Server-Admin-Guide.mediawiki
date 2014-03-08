@@ -54,7 +54,7 @@ Unless there is specific reason to do otherwise, install rOCCI-server instances 
 |Configure your system to use the rOCCI-server build repository.
  apt-key adv --fetch-keys http://scientific.zcu.cz/repos/jenkins-builder.asc
  apt-key adv --fetch-keys http://scientific.zcu.cz/repos/valtri2.asc
- cat << EOF > /etc/apt/sources.list.d/rocci-wheezy.list
+ cat &lt;&lt; EOF &gt; /etc/apt/sources.list.d/rocci-wheezy.list
  deb http://scientific.zcu.cz/repos/rOCCI/debian/ wheezy/
  deb-src http://scientific.zcu.cz/repos/rOCCI/debian/ wheezy/
  EOF
@@ -67,7 +67,7 @@ Install Apache and passenger.
  a2ensite occi-ssl
  service apache2 reload
 |
- RPM packages are not ready, yet. Install [[rOCCI Server Admin Guide#from source|from source]].
+RPM packages are not ready, yet. Install [[rOCCI Server Admin Guide#from source|from source]].
 |-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
