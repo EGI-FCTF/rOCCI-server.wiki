@@ -296,7 +296,8 @@ UMD is currently only available for [http://repository.egi.eu/category/umd_relea
 </LI>
 </OL>
 </LI>
-<LI>Make Sure <code>mod_gridsite</code> is loaded when WebServer starts:
+<LI>Make sure <code>mod_gridsite</code> is loaded when WebServer starts. If you are installing in accordance with the previous step, it is '''already OK'''. Otherwise, you may need to add a config file (see example in <code>/opt/rOCCI-server/examples/etc/apache2/mods-available/zgridsite.load</code>) and enable the module.
+<!--
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
@@ -311,7 +312,7 @@ UMD is currently only available for [http://repository.egi.eu/category/umd_relea
 |-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
-|}
+|}-->
 </LI>
 <LI>Activate GridSite in you Virtual Host's configuration file&mdash;<code>/etc/apache2/sites-available/occi-ssl</code> or <code>/etc/httpd/conf.d/occi-ssl.conf</code>, respectively.
 <OL>
