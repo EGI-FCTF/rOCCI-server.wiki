@@ -246,7 +246,11 @@ and
 
 ==== Use with GridSite and VOMS (optional) ====
 
-As long as your site is a part of the EGI [http://www.egi.eu/infrastructure/cloud/ Federated Cloud infrastructure], or another infrastructure relying on Virtual Organization Management Services (VOMS), you also need to install the [http://egee.cesnet.cz/cvsweb/SEC/GridSite_Install.pdf  '''GridSite''' module for Apache]. Choose repository to install from. GridSite '''''is''''' available from standard distribution repositories (EPEL, Debian) but not always in its most recent versions. EGI's UMD repository may be a better source, especially if you are a part of EGI.
+As long as your site is a part of the EGI [http://www.egi.eu/infrastructure/cloud/ Federated Cloud infrastructure], or another infrastructure relying on Virtual Organization Management Services (VOMS), you also need to install the [http://egee.cesnet.cz/cvsweb/SEC/GridSite_Install.pdf  '''GridSite''' module for Apache]. 
+
+<OL>
+<LI>
+Choose repository to install from. GridSite '''''is''''' available from standard distribution repositories (EPEL, Debian) but not always in its most recent versions. EGI's UMD repository may be a better source, especially if you are a part of EGI.
 <OL>
 <LI>Installing from standard distro repositories:
 {|
@@ -289,6 +293,8 @@ UMD is currently only available for [http://repository.egi.eu/category/umd_relea
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
 |}
+</LI>
+</OL>
 </LI>
 <LI>Make Sure <code>mod_gridsite</code> is loaded when WebServer starts:
 {|
