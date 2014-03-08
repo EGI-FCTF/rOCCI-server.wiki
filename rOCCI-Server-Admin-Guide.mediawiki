@@ -551,6 +551,10 @@ You should receive a rendering of the current model. For instance, for fresh Ope
 In both cases you should receive a text rendering of the OCCI model, looking approximately like the following:
 [[img/rOCCI-server-model-listing-txt-example.png|alt=Model listing example -- command line]]<BR>
 '''Fig.&nbsp;4:''' Example model listing in the command line
+
+If, instead of the model, you receive a message like this:
+ Authentication failed! The following strategies are supported "voms, x509, basic"!
+rOCCI-server works but your Cloud Manager was unable to authenticate you. Check your authentication details!
 <!--</OL>
 </LI>-->
 </OL>
