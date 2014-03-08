@@ -41,7 +41,11 @@ Unless there is specific reason to do otherwise, install rOCCI-server instances 
 
 = Installation and Configuration =
 
+rOCCI-server installation consists of two discrete steps&mdash;[[rOCCI Server Admin Guide#installing rocci-server|installing the server]] and [[rOCCI Server Admin Guide#configuring backends|choosing/configuring the backend]] to use, followed by [[rOCCI Server Admin Guide#configuring access|setting up user access]].
+
 == Installing rOCCI-server ==
+
+You can install release versions [[rOCCI Server Admin Guide#from repository|from repositories]] if packages are available for your distribution, or install any release or development version [[rOCCI Server Admin Guide#from source|from source]].
 
 === From Repository ===
 
