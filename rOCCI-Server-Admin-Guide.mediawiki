@@ -53,7 +53,7 @@ rOCCI-server requires certain preparation before you can run it, or even install
 <UL>
 <LI>Make sure '''Ruby version at least 1.9.3''' is available to you &ndash; either already installed, or present in the repository.<BR>''Tip for SL6: [https://github.com/imeyer/ruby-1.9.3-rpm Ian Meyer's Guide] works well.''
 </LI>
-<LI> '''Make sure''' the host certificate and key are already in place where <code>mod_ssl</code> expects them and that the certificate will be readable to the <code>apache</code> account (or whatever service account you are using) once you install the Web Server!</LI>
+<LI>Make sure the '''host certificate and key''' are already in place where <code>mod_ssl</code> expects them and that the certificate will be readable to the <code>apache</code> account (or whatever service account you are using) once you install the Web Server! Examples used throughout this Guide expect certificates in <code>/etc/grid-security</code>.</LI>
 </UL>
 
 === From Repository ===
