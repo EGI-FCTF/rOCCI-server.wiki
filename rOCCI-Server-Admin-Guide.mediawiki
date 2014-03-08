@@ -228,7 +228,7 @@ and
 ''Note: In case your rOCCI-server is not collocated with OpenNebula, these both need to point to the rOCCI-server. A different attribute is used to indicate the OpenNebula server.''
 </LI>
 </OL>
-<LI>Restart the WebServer:
+<LI>Restart the WebServer. You may skip this step if you are going to configure GridSite next.
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
@@ -337,6 +337,20 @@ UMD is currently only available for [http://repository.egi.eu/category/umd_relea
 </OL>
 </LI>
 <LI>Make sure your ''VOMS'' settings are present, either in <code>/etc/vomses</code> or as <code>.lsc</code> files in the <code>/etc/grid-security/vomsdir</code> structure.</LI>
+</LI>
+<LI>Restart the WebServer.
+{|
+! APT-based distributions (Debian, Ubuntu, &hellip;)
+! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
+|-
+|
+ service apache2 restart
+|
+ service httpd restart
+|-
+|''Tested in Debian 7 Wheezy''
+|''Tested in SL 6.5 Carbon''
+|}
 </LI>
 </OL>
 
