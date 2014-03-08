@@ -60,7 +60,7 @@ Unless there is specific reason to do otherwise, install rOCCI-server instances 
 |''Tested in SL 6.5 Carbon''
 |}
 
-You are now ready to continue by [[#Configuring Backends]].
+You are now ready to continue by [#Configuring Backends].
 
 === From Source ===
 
