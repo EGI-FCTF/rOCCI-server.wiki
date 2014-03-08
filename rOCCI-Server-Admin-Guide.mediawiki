@@ -47,6 +47,15 @@ rOCCI-server installation consists of two discrete steps&mdash;[[rOCCI Server Ad
 
 You can install release versions [[rOCCI Server Admin Guide#from repository|from repositories]] if packages are available for your distribution, or install any release or development version [[rOCCI Server Admin Guide#from source|from source]].
 
+=== Prerequisites ===
+
+rOCCI-server requires certain preparation before you can run it, or even install it.
+<UL>
+<LI>Make sure '''Ruby version at least 1.9.3''' is available to you &ndash; either already installed, or present in the repository.<BR>''Tip for SL6: [https://github.com/imeyer/ruby-1.9.3-rpm Ian Meyer's Guide] works well.''
+</LI>
+<LI> '''Make sure''' the host certificate and key are already in place where <code>mod_ssl</code> expects them and that the certificate will be readable to the <code>apache</code> account (or whatever service account you are using) once you install the Web Server!</LI>
+<UL>
+
 === From Repository ===
 
 ''Note: Packages are, for now, '''experimental'''. Be sure to report issues, and come back here for updates on repository location.''
@@ -88,8 +97,6 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
 ''Note: For now, instructions are given for MASTER. No stable releases available yet.''
 
 <OL>
-<LI>Make sure '''Ruby version at least 1.9.3''' is available to you &ndash; either already installed, or present in the repository.<BR>''Tip for SL6: [https://github.com/imeyer/ruby-1.9.3-rpm Ian Meyer's Guide] works well.''
-</LI>
 <LI>Install system prerequisites:
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
@@ -104,7 +111,7 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
 |''Tested in SL 6.5 Carbon''
 |}
 </LI>
-<LI>If you plan to access rOCCI-server  through Passenger/apache (recommended), continue by installing and configuring the Apache Web Server. '''Make sure''' the host certificate and key are already in place where <code>mod_ssl</code> expects them and that the certificate is readable to the <code>apache</code> account!
+<LI>If you plan to access rOCCI-server  through Passenger/apache (recommended), continue by installing and configuring the Apache Web Server.
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
