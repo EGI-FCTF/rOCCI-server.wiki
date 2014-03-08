@@ -250,7 +250,7 @@ Unless you plan to use the ''Dummy'' backend only, '''your cloud manager should 
 
 The OpenNebula backend is bundled with rOCCI-server. Follow these steps to configure and activate it:
 <OL>
-<LI>Make sure OpenNebula is already installed in your environment. Otherwise it is highest time to install it. Note that installation of OpenNebula is beyond the scope of this Admin Guide. You may find useful some of the available [http://opennebula.org/documentation/tutorials/ OpenNebula Tutorials].
+<LI>Make sure '''OpenNebula''' is '''already installed''' in your environment. Otherwise it is highest time to install it. Note that installation of OpenNebula is beyond the scope of this Admin Guide. You may find useful some of the available [http://opennebula.org/documentation/tutorials/ OpenNebula Tutorials].
 </LI>
 <LI>Create a <code>rocci</code> account for the rOCCI-server backend in OpenNebula and make it a member of the <code>oneadmin</code> group:
  su - oneadmin
