@@ -45,9 +45,22 @@ Unless there is specific reason to do otherwise, install rOCCI-server instances 
 
 === From Repository ===
 
-rOCCI-server packages are currently not available, but they will become available at a later date. The only installation method currently supported is installation from source. See immediately bellow.
+''Note: Packages are, for now, '''experimental'''. Be sure to report issues, and come back here for updates on repository location.''
 
+{|
+! APT-based distributions (Debian, Ubuntu, &hellip;)
+! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
+|-
+|
+ 
+|
+ RPM packages are not ready, yet. Install from source.
+|-
+|''Tested in Debian 7 Wheezy''
+|''Tested in SL 6.5 Carbon''
+|}
 
+You are now ready to continue by [[#Configuring Backends]].
 
 === From Source ===
 
