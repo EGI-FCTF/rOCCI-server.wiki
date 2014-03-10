@@ -169,7 +169,7 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
  bundle exec passenger-install-apache2-module --auto
  bundle exec passenger-install-apache2-module --snippet > passenger.load
 </LI>
-<LI>Finalize Web Server configuration as <code>root</code> and restart. This step relies on an example config file, which may be modified to your needs. Consult the maintenance section for more. Whatever you do, make sure the config file is '''not publicly readable''' as it typically contains passwords.
+<LI>Finalize Web Server configuration as <code>root</code> and restart. This step relies on example config files, which may be modified to your needs. Consult the maintenance section for more. Whatever you do, make sure the ''VirtualHost'' config file is '''not publicly readable''' as it typically contains passwords.
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
@@ -180,6 +180,8 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
  /etc/apache2/sites-available/
  chmod o-rwx /etc/apache2/sites-available/occi-ssl
  echo Listen 11443 >> /etc/apache2/ports.conf
+ cp /opt/rOCCI-server/examples/etc/apache2/conf.d/security\
+ /etc/apache2/conf.d/
  cp /opt/rOCCI-server/passenger.load /etc/apache2/mods-available/
  
  a2enmod passenger
@@ -192,6 +194,8 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
  /etc/httpd/conf.d/occi-ssl.conf
  chmod o-rwx /etc/httpd/conf.d/occi-ssl.conf
  echo Listen 11443 >> /etc/httpd/conf/httpd.conf
+ cp /opt/rOCCI-server/examples/etc/apache2/conf.d/security\
+ /etc/httpd/conf.d/
  cp /opt/rOCCI-server/passenger.load /etc/httpd/conf.d/passenger.conf
 At this point you need to deal with SELinux. Although disabling it altogether is not recommended, it was the only way the authors were demonstrably able to make rOCCI-server accessible. Contributions are welcome.
 <!--
