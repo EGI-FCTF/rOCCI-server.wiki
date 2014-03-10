@@ -119,12 +119,13 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
 |-
 |
  apt-get install -y libcurl4-openssl-dev \
- apache2-mpm-worker libapr1-dev libaprutil1-dev \
- apache2-threaded-dev build-essential
+ apache2-mpm-worker libapr1-dev \
+ libaprutil1-dev apache2-threaded-dev \
+ build-essential libapache2-modsecurity
 |
  yum install -y gcc-c++ curl-devel httpd \
  httpd-devel apr-devel apr-util-devel mod_ssl \
- policycoreutils-python
+ policycoreutils-python mod_security
 |-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
