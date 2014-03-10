@@ -169,7 +169,7 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
  bundle exec passenger-install-apache2-module --auto
  bundle exec passenger-install-apache2-module --snippet > passenger.load
 </LI>
-<LI>Finalize Web Server configuration as <code>root</code> and restart. This step relies on example config files, which may be modified to your needs. Consult the maintenance section for more. Whatever you do, make sure the ''VirtualHost'' config file is '''not publicly readable''' as it typically contains passwords.
+<LI>Finalize Web Server configuration as <code>root</code> and restart. This step relies on example config files, which may be modified to your needs. Consult the maintenance section for more. Whatever you do, make sure the ''VirtualHost'' config file is '''not publicly readable''' as it typically contains passwords (the <code>chmod</code> snippet bellow takes care of that, for instance).
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
