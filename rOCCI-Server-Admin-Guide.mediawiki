@@ -187,7 +187,7 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
  a2ensite occi-ssl
  service apache2 restart
 |
-{!-- if &#91; "$(whoami)" &#61; "rocci" &#93;; then exit; fi-->
+<!-- if &#91; "$(whoami)" &#61; "rocci" &#93;; then exit; fi-->
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl\
  /etc/httpd/conf.d/occi-ssl.conf
  chmod o-rwx /etc/httpd/conf.d/occi-ssl.conf
