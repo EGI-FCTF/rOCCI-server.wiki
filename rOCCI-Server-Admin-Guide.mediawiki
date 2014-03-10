@@ -144,14 +144,14 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
  adduser --system --disabled-password --group \
  --shell /bin/sh --home /var/lib/rocci rocci
  mkdir -p /opt/rOCCI-server
- chown rocci:rocci /opt/rOCCI-server
- su - rocci
+ mkdir -p /var/log/rocci-server
+ chown rocci:rocci /var/log/rocci-server
 |
  mkdir /var/lib/rocci
  adduser --system --shell /bin/sh --home /var/lib/rocci rocci
  mkdir -p /opt/rOCCI-server
- chown rocci:rocci /opt/rOCCI-server
- su - rocci
+ mkdir -p /var/log/rocci-server
+ chown rocci:rocci /var/log/rocci-server
 |-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
@@ -175,7 +175,7 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |
- if &#91; "$(whoami)" &#61; "rocci" &#93;; then exit; fi
+<!-- if &#91; "$(whoami)" &#61; "rocci" &#93;; then exit; fi-->
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl\
  /etc/apache2/sites-available/
  chmod o-rwx /etc/apache2/sites-available/occi-ssl
@@ -189,7 +189,7 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
  a2ensite occi-ssl
  service apache2 restart
 |
- if &#91; "$(whoami)" &#61; "rocci" &#93;; then exit; fi
+{!-- if &#91; "$(whoami)" &#61; "rocci" &#93;; then exit; fi-->
  cp /opt/rOCCI-server/examples/etc/apache2/sites-available/occi-ssl\
  /etc/httpd/conf.d/occi-ssl.conf
  chmod o-rwx /etc/httpd/conf.d/occi-ssl.conf
