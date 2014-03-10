@@ -506,7 +506,7 @@ You may make rOCCI-server listen on a port different than the default 11443. The
 # <code>/etc/apache2/ports.conf</code>, using the <code>Listen</code> directive
 # <code>/etc/apache2/sites-available/occi-ssl</code> in the <code>VirtualHost</code> tag
 # <code>/etc/apache2/sites-available/occi-ssl</code>, the <code>ROCCI_SERVER_PORT</code> attribute
-# Provided you plan to run multiple instances of rOCCI-server in one machine, then also <code>/etc/apache2/sites-available/occi-ssl</code>, the <code>ROCCI_SERVER_LOG_DIR</code> attribute, where it is recommended to add the given instance's port as a postfix to the log dir name.
+# Provided you plan to run multiple instances of rOCCI-server in one machine, then, also in <code>/etc/apache2/sites-available/occi-ssl</code>, the <code>ROCCI_SERVER_LOG_DIR</code> attribute, where it is recommended to add the given instance's port as a postfix to the log dir name for differentiation.
 Choose whichever port you want, but keep the setting aligned across all three locations. After changing port settings in all places, restart the WebServer with
  service apache2 restart
 
