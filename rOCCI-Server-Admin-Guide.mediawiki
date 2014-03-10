@@ -162,10 +162,8 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
  cd /opt/rOCCI-server
  git checkout master
 </LI>
-<LI>Install Ruby dependencies
+<LI>Install Ruby dependencies and the Passenger Apache module.
  bundle install --deployment
-</LI>
-<LI>Install Passenger Apache module.
  bundle exec passenger-install-apache2-module --auto
  bundle exec passenger-install-apache2-module --snippet > passenger.load
 </LI>
