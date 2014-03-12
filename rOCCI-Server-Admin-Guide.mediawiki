@@ -494,7 +494,7 @@ https://github.com/arax/rOCCI-server/blob/master/etc/authn_strategies/keystone/p
 In case you have installed rOCCI-server from source, you can also obtain updates that way. To update, do the following:
  cd /opt/rOCCI-server
  git pull
- bundle install --deployment --without development test
+ bundle install --deployment
 
 == Changing Default Configuration ==
 
