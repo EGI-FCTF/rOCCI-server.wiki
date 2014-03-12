@@ -163,7 +163,7 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
  git checkout master
 </LI>
 <LI>Install Ruby dependencies and the Passenger Apache module.
- bundle install --deployment
+ bundle install --deployment --without development test
  bundle exec passenger-install-apache2-module --auto
  bundle exec passenger-install-apache2-module --snippet > passenger.load
 </LI>
@@ -494,7 +494,7 @@ https://github.com/arax/rOCCI-server/blob/master/etc/authn_strategies/keystone/p
 In case you have installed rOCCI-server from source, you can also obtain updates that way. To update, do the following:
  cd /opt/rOCCI-server
  git pull
- bundle install --deployment
+ bundle install --deployment --without development test
 
 == Changing Default Configuration ==
 
