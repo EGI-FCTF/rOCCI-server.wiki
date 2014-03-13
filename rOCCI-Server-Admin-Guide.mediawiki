@@ -184,6 +184,7 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
  
  a2enmod passenger
  a2enmod ssl
+ a2enmod mod-security
  a2ensite occi-ssl
  service apache2 restart
 |
