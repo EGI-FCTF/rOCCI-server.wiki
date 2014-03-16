@@ -51,8 +51,6 @@ You can install release versions [[rOCCI Server Admin Guide#from repository|from
 
 Regardless of the installation method or source, rOCCI-server requires certain preparation before you can run it, or even install it.
 <OL>
-<LI>Make sure '''Ruby version at least 1.9.3''' is available to you &ndash; either already installed, or present in the repository.<BR>''Tip for SL6: [https://github.com/imeyer/ruby-1.9.3-rpm Ian Meyer's Guide] works well.''
-</LI>
 <LI>Make sure the '''host certificate and key''' are already in place where <code>mod_ssl</code> expects them and that the certificate will be readable to the <code>apache</code> account (or whatever service account you are using) once you install the Web Server! Examples used throughout this Guide expect certificates in <code>/etc/grid-security</code>.</LI>
 </OL>
 Once these conditions are satisfied, you may proceed with the installation.
@@ -98,6 +96,8 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
 ''Note: For now, instructions are given for MASTER. No stable releases available yet.''
 
 <OL>
+<LI>Make sure '''Ruby version at least 1.9.3''' is available to you &ndash; either already installed, or present in the repository.<BR>''Tip for SL6: rOCCI-server packages available from [https://appdb.egi.eu/store/software/rocci.server the EGI AppDB] contain an embedded Ruby 1.9.3, consider installing [[rOCCI-Server-Admin-Guide#From_Repository | From Repository]]''
+</LI>
 <LI>Install system prerequisites:
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
