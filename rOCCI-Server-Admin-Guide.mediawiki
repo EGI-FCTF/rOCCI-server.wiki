@@ -86,6 +86,9 @@ Enable <code>mod_ssl</code> and the rOCCI Virtual Host, and reload Apache config
 Install the <code>occi-server</code> package:
  rpm -ivh http://repository.egi.eu/community/software/rocci.server/1.0.x/candidates/v1.0.0/sl/6/x86_64/RPMS/occi-server-1.0.0.beta.3-1.el6.x86_64.rpm
 Install Apache and related modules:
+ yum install -y gcc-c++ curl-devel httpd \
+ httpd-devel apr-devel apr-util-devel mod_ssl \
+ policycoreutils-python mod_security
 |-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
