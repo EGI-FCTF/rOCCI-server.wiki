@@ -72,13 +72,15 @@ Once these conditions are satisfied, you may proceed with the installation.
  &gt;&gt; /etc/apt/sources.list.d/rocci-wheezy.list
 Install Apache, Passenger, and rOCCI-server.
  apt-get update
- apt-get install -y apache2-mpm-worker libapache2-mod-passenger
+ apt-get install -y apache2-mpm-worker libapache2-mod-passenger\
+ libapache2-modsecurity
  apt-get install -y rocci-server
 <!--
 ''Note: If rOCCI-server was for any reason set-up '''before Apache''', these steps must be performed manually:''
 -->
 Enable <code>mod_ssl</code> and the rOCCI Virtual Host, and reload Apache configuration:
  a2enmod ssl
+ a2enmod mod-security
  a2ensite occi-ssl
  service apache2 reload
 
