@@ -101,8 +101,9 @@ Install rOCCI-server.
  yum install -y occi-server
 Install Phusion Passenger (follow instructions given to you by the installation script).
  /opt/occi-server/embedded/bin/passenger-install-apache2-module
- /opt/occi-server/embedded/bin/passenger-install-apache2-module --snippet > /etc/httpd/conf.d/passenger.conf
-Make sure required modules <code>ssl</code>, <code>mod-security</code> and <core>passenger</code> are enabled and the <code>occi-ssl</code> Virtual Host is in place, then reload Apache configuration.
+ /opt/occi-server/embedded/bin/passenger-install-apache2-module --snippet \
+ &gt; /etc/httpd/conf.d/passenger.conf
+Make sure required modules <code>ssl</code>, <code>mod-security</code> and <code>passenger</code> are enabled and the <code>occi-ssl</code> Virtual Host is in place, then reload Apache configuration.
 |-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
