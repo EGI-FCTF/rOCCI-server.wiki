@@ -90,13 +90,17 @@ Enable required modules and the <code>occi-ssl</code> Virtual Host, and reload A
  a2enmod mod-security
  a2ensite occi-ssl
 |
-Install the <code>occi-server</code> package:
- rpm -ivh http://repository.egi.eu/community/software/rocci.server/1.0.x/candidates/v1.0.0/sl/6/x86_64/RPMS/occi-server-1.0.0.beta.3-1.el6.x86_64.rpm
 Enable EPEL, Install Apache and related modules:
  rpm -ivh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
  yum install -y gcc-c++ curl-devel httpd \
  httpd-devel apr-devel apr-util-devel mod_ssl \
  policycoreutils-python mod_security
+Add rOCCI-server repository.
+ yum-config-manager --add-repo http://repository.egi.eu/community/software/rocci.server/1.0.x/candidates/v1.0.0/repofiles/sl-6-x86_64-candidate.repo
+Install rOCCI-server.
+ yum install -y occi-server
+Install Phusion Passenger (follow instructions given to you by the installation script).
+ /opt/occi-server/embedded/bin/passenger-install-apache2-module
 |-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
