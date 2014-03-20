@@ -231,7 +231,7 @@ At this point you need to deal with SELinux. Although disabling it altogether is
 
 == Configuring Backends ==
 
-rOCCI-server comes bundled with supported backends. In case you have followed this guide to install the rOCCI-sever, you will find backend configuration files in <code>/opt/rOCCI-server/etc/backends</code>. Currently (Spring 2014) there are two backends bundled: ''OpenNebula'' and the ''Dummy'' backend.
+rOCCI-server comes bundled with supported backends. In case you have followed this guide to install the rOCCI-sever, you will find backend configuration in Apache2 Virtual Host configuration file. Currently (Spring 2014) there are two backends bundled: ''OpenNebula'' and the ''Dummy'' backend.
 
 Unless you plan to use the ''Dummy'' backend only, '''your cloud manager should already be installed at this point.'''
 
