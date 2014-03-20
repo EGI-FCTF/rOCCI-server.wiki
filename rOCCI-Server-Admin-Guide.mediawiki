@@ -437,7 +437,7 @@ Basically, there are three ways of maintaining user identities, at least conside
 | EGI Federated Cloud and other infrastructures use [https://github.com/EGI-FCTF/fctf-perun Perun] to maintain user accounts. If you are an EGI member, you should use it. If not, you are welcome to consider it.
 |-
 ! Autocreation
-| rOCCI-server provides a facility to automatically create accounts for newly arriving users. This does not necessarily mean that everybody will be allowed access; there is a validation layer that allows you to set policies that allow only users with certificates, users from given VOs, with given roles, etc. However, using autocreation is generally not advisable as it can only create accounts. There is no automated way to block, delete accounts, etc.
+| ''Not supported yet!'' <!-- rOCCI-server provides a facility to automatically create accounts for newly arriving users. This does not necessarily mean that everybody will be allowed access; there is a validation layer that allows you to set policies that allow only users with certificates, users from given VOs, with given roles, etc. However, using autocreation is generally not advisable as it can only create accounts. There is no automated way to block, delete accounts, etc. -->
 |}
 
 ==== Authentication Drivers in OpenNebula ====
