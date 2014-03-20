@@ -84,7 +84,7 @@ Install rOCCI-server.
 <!--
 ''Note: If rOCCI-server was for any reason set-up '''before Apache''', these steps must be performed manually:''
 -->
-Enable <code>mod_ssl</code> and the rOCCI Virtual Host, and reload Apache configuration:
+Enable required modules and the <code>occi-ssl</code> Virtual Host, and reload Apache configuration:
  a2enmod ssl
  a2enmod passenger
  a2enmod mod-security
