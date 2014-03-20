@@ -63,23 +63,30 @@ Once these conditions are satisfied, you may proceed with the installation.
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
-|Configure your system to use the rOCCI-server build repository.
- apt-key adv --fetch-keys http://scientific.zcu.cz/repos/jenkins-builder.asc
- apt-key adv --fetch-keys http://scientific.zcu.cz/repos/valtri2.asc
- echo deb http://scientific.zcu.cz/repos/rOCCI/debian/ wheezy/ \
- &gt; /etc/apt/sources.list.d/rocci-wheezy.list
- echo deb-src http://scientific.zcu.cz/repos/rOCCI/debian/ wheezy/ \
- &gt;&gt; /etc/apt/sources.list.d/rocci-wheezy.list
-Install Apache, Passenger, and rOCCI-server.
+|
+Add official Phusion Passenger repository.
+ gpg --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7
+ gpg --armor --export 561F9B9CAC40B2F7 &#124; sudo apt-key add -
+ apt-get install apt-transport-https
+ echo "deb https://oss-binaries.phusionpassenger.com/apt/passenger wheezy main" \
+ &gt; /etc/apt/sources.list.d/passenger-wheezy.list 
+Install Apache and Phusion Passenger.
  apt-get update
- apt-get install -y apache2-mpm-worker libapache2-mod-passenger\
+ apt-get install -y apache2 libapache2-mod-passenger\
  libapache2-modsecurity
- apt-get install -y rocci-server
+Add rOCCI-server repository.
+ apt-key adv --fetch-keys http://repository.egi.eu/community/keys/APPDBCOMM-DEB-PGP-KEY.asc
+ echo "deb http://repository.egi.eu/community/software/rocci.server/1.0.x/candidates/v1.0.0/debian wheezy main" \
+ &gt; /etc/apt/sources.list.d/rocci-server-wheezy.list
+Install rOCCI-server.
+ apt-get update
+ apt-get install -y occi-server
 <!--
 ''Note: If rOCCI-server was for any reason set-up '''before Apache''', these steps must be performed manually:''
 -->
 Enable <code>mod_ssl</code> and the rOCCI Virtual Host, and reload Apache configuration:
  a2enmod ssl
+ a2enmod passenger
  a2enmod mod-security
  a2ensite occi-ssl
 |
