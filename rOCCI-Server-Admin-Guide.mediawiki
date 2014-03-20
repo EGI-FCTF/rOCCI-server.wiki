@@ -70,10 +70,10 @@ Add official Phusion Passenger repository.
  apt-get install apt-transport-https
  echo "deb https://oss-binaries.phusionpassenger.com/apt/passenger wheezy main" \
  &gt; /etc/apt/sources.list.d/passenger-wheezy.list 
-Install Apache and Phusion Passenger.
+Install Apache, Memcache and Phusion Passenger.
  apt-get update
  apt-get install -y apache2 libapache2-mod-passenger\
- libapache2-modsecurity
+ libapache2-modsecurity memcached
 Add rOCCI-server repository.
  apt-key adv --fetch-keys http://repository.egi.eu/community/keys/APPDBCOMM-DEB-PGP-KEY.asc
  echo "deb http://repository.egi.eu/community/software/rocci.server/1.0.x/candidates/v1.0.0/debian wheezy main" \
@@ -90,11 +90,11 @@ Enable required modules and the <code>occi-ssl</code> Virtual Host, and reload A
  a2enmod mod-security
  a2ensite occi-ssl
 |
-Enable EPEL, Install Apache and related modules:
+Enable EPEL, Install Apache with required modules and Memcache:
  rpm -ivh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
  yum install -y gcc-c++ curl-devel httpd \
  httpd-devel apr-devel apr-util-devel mod_ssl \
- policycoreutils-python mod_security
+ policycoreutils-python mod_security memcached
 Add rOCCI-server repository.
  yum-config-manager --add-repo http://repository.egi.eu/community/software/rocci.server/1.0.x/candidates/v1.0.0/repofiles/sl-6-x86_64-candidate.repo
 Install rOCCI-server.
