@@ -105,6 +105,9 @@ Install Phusion Passenger (follow instructions given to you by the installation 
  /opt/occi-server/embedded/bin/passenger-install-apache2-module --auto --languages ruby
  /opt/occi-server/embedded/bin/passenger-install-apache2-module --snippet \
  &gt; /etc/httpd/conf.d/passenger.conf
+Make sure Apache listens on selected port (11443 by default):
+ echo Listen 11443 >> /etc/httpd/conf/httpd.conf
+At this point you need to deal with SELinux. Although disabling it altogether is not recommended, it was the only way the authors were demonstrably able to make rOCCI-server accessible. Contributions are welcome. 
 Make sure required modules <code>ssl</code>, <code>mod-security</code> and <code>passenger</code> are enabled and the <code>occi-ssl</code> Virtual Host is in place, then (re)start Apache.
  service httpd restart
 |-
