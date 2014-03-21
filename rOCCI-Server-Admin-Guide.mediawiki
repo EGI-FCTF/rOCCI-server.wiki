@@ -90,11 +90,12 @@ Enable required modules and the <code>occi-ssl</code> Virtual Host, and reload A
  a2enmod mod-security
  a2ensite occi-ssl
 |
-Enable EPEL, Install Apache with required modules and Memcache:
+Enable EPEL, Install Apache with required modules, Passenger dependencies, and Memcache:
  rpm -ivh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
  yum install -y gcc-c++ curl-devel httpd \
  httpd-devel apr-devel apr-util-devel mod_ssl \
- policycoreutils-python mod_security memcached
+ policycoreutils-python mod_security memcached \
+ openssl-devel zlib-devel
 Add rOCCI-server repository.
  cd /etc/yum.repos.d
  wget http://repository.egi.eu/community/software/rocci.server/1.0.x/candidates/v1.0.0/repofiles/sl-6-x86_64-candidate.repo
