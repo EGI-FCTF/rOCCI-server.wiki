@@ -89,6 +89,7 @@ Enable required modules and the <code>occi-ssl</code> Virtual Host, and reload A
  a2enmod passenger
  a2enmod mod-security
  a2ensite occi-ssl
+ service apache2 reload
 |
 Enable EPEL, Install Apache with required modules, Passenger dependencies, and Memcache:
  rpm -ivh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
