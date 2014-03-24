@@ -84,6 +84,8 @@ Install rOCCI-server.
 <!--
 ''Note: If rOCCI-server was for any reason set-up '''before Apache''', these steps must be performed manually:''
 -->
+Unless already configured, make Apache listen on port 11443
+ echo Listen 11443 >> /etc/apache2/ports.conf
 Enable required modules and the <code>occi-ssl</code> Virtual Host, and reload Apache configuration:
  a2enmod ssl
  a2enmod passenger
