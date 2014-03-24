@@ -68,8 +68,8 @@ Add official Phusion Passenger repository.
  gpg --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7
  gpg --armor --export 561F9B9CAC40B2F7 &#124; apt-key add -
  apt-get install -y apt-transport-https
- echo "deb https://oss-binaries.phusionpassenger.com/apt/passenger wheezy main" \
- &gt; /etc/apt/sources.list.d/passenger-wheezy.list 
+ echo 'deb https://oss-binaries.phusionpassenger.com/apt/passenger wheezy main' &gt;\
+ /etc/apt/sources.list.d/passenger-wheezy.list 
 Install Apache, Memcache and Phusion Passenger.
  apt-get update
  apt-get install -y apache2 libapache2-mod-passenger\
