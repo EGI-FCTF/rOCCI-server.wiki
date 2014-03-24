@@ -385,12 +385,13 @@ UMD is currently only available for [http://repository.egi.eu/category/umd_relea
 </LI>
 <LI>Make sure your ''VOMS'' settings are present, either in <code>/etc/vomses</code> or as <code>.lsc</code> files in the <code>/etc/grid-security/vomsdir</code> structure.</LI>
 </LI>
-<LI>Restart the WebServer.
+<LI>Enable GridSite and restart the WebServer.
 {|
 ! APT-based distributions (Debian, Ubuntu, &hellip;)
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |
+ a2enmod zgridsite
  service apache2 restart
 |
  service httpd restart
