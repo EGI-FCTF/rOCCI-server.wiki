@@ -1,3 +1,0 @@
-[[AG-Introduction.mediawiki|alt=intro]]
-
-[[AG Troubleshooting]]
