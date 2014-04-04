@@ -1,3 +1,3 @@
-[[AG Introduction]]
+[[include:AG-Introduction]]
 
 [[AG Troubleshooting]]
