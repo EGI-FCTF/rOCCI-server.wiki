@@ -1,3 +1,3 @@
-[[include:https://github.com/EGI-FCTF/rOCCI-server/wiki/AG-Introduction]]
+[[include:/AG-Introduction]]
 
 [[AG Troubleshooting]]
