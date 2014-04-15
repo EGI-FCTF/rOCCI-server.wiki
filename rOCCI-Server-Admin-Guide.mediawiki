@@ -78,8 +78,8 @@ Install Apache, Memcache, Phusion Passenger and git.
  libapache2-modsecurity memcached git
 Add rOCCI-server repository.
  apt-key adv --fetch-keys http://repository.egi.eu/community/keys/APPDBCOMM-DEB-PGP-KEY.asc
- echo "deb http://repository.egi.eu/community/software/rocci.server/1.0.x/releases/debian wheezy main" \
- &gt; /etc/apt/sources.list.d/rocci-server-wheezy.list
+ cd /etc/apt/sources.list.d
+ wget http://repository.egi.eu/community/software/rocci.server/1.0.x/releases/repofiles/debian-wheezy-amd64.list
 Install rOCCI-server.
  apt-get update
  apt-get install -y occi-server
@@ -103,7 +103,7 @@ Enable EPEL, Install Apache with required modules, Passenger dependencies, and M
  openssl-devel zlib-devel git
 Add rOCCI-server repository.
  cd /etc/yum.repos.d
- wget http://repository.egi.eu/community/software/rocci.server/1.0.x/releases/repofiles/sl-6-x86_64-candidate.repo
+ wget http://repository.egi.eu/community/software/rocci.server/1.0.x/releases/repofiles/sl-6-x86_64.repo
 Install rOCCI-server.
  yum install -y occi-server
 Install Phusion Passenger (follow instructions given to you by the installation script).
