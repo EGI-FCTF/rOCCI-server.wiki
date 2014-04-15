@@ -1,7 +1,5 @@
 = Introduction =
 
-'''<span style="color: red;">This Guide is just being created. It is not ready for use!</span>'''
-
 [http://occi-wg.org/ OCCI] (the [http://occi-wg.org/ Open Cloud Computing Interface]) is a standard by the [http://www.ogf.org/ Open Grid Forum], specifying a protocol and API to perform various remote management tasks in clouds. The rOCCI-server extends cloud managers, which are not OCCI-compliant natively, with its own OCCI interface. It is based on the rOCCI (Ruby OCCI) Framework.
 
 == Architecture ==
@@ -80,7 +78,7 @@ Install Apache, Memcache, Phusion Passenger and git.
  libapache2-modsecurity memcached git
 Add rOCCI-server repository.
  apt-key adv --fetch-keys http://repository.egi.eu/community/keys/APPDBCOMM-DEB-PGP-KEY.asc
- echo "deb http://repository.egi.eu/community/software/rocci.server/1.0.x/candidates/v1.0.0/debian wheezy main" \
+ echo "deb http://repository.egi.eu/community/software/rocci.server/1.0.x/releases/debian wheezy main" \
  &gt; /etc/apt/sources.list.d/rocci-server-wheezy.list
 Install rOCCI-server.
  apt-get update
@@ -105,7 +103,7 @@ Enable EPEL, Install Apache with required modules, Passenger dependencies, and M
  openssl-devel zlib-devel git
 Add rOCCI-server repository.
  cd /etc/yum.repos.d
- wget http://repository.egi.eu/community/software/rocci.server/1.0.x/candidates/v1.0.0/repofiles/sl-6-x86_64-candidate.repo
+ wget http://repository.egi.eu/community/software/rocci.server/1.0.x/releases/repofiles/sl-6-x86_64-candidate.repo
 Install rOCCI-server.
  yum install -y occi-server
 Install Phusion Passenger (follow instructions given to you by the installation script).
