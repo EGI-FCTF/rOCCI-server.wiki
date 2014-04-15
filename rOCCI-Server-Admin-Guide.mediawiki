@@ -126,7 +126,7 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
 
 === From Source ===
 
-''Note: For now, instructions are given for MASTER. No stable releases available yet.''
+''Note: These instructions are given for the 1.0.x branch (STABLE).''
 
 <OL>
 <LI>Make sure '''Ruby version at least 1.9.3''' is available to you &ndash; either already installed, or present in the repository.<BR>''Tip for SL6: rOCCI-server packages available from [https://appdb.egi.eu/store/software/rocci.server the EGI AppDB] contain an embedded Ruby 1.9.3, consider installing [[rOCCI-Server-Admin-Guide#From_Repository | From Repository]]''
@@ -174,26 +174,29 @@ You are now ready to continue by [[rOCCI Server Admin Guide#configuring backends
 ! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
 |-
 |
+ mkdir /var/lib/rocci
  adduser --system --disabled-password --group \
  --shell /bin/sh --home /var/lib/rocci rocci
  mkdir -p /opt/rOCCI-server
- mkdir -p /var/log/rocci-server
- chown rocci:rocci /var/log/rocci-server
+ chown rocci:rocci /opt/rOCCI-server
 |
  mkdir /var/lib/rocci
  adduser --system --shell /bin/sh --home /var/lib/rocci rocci
  mkdir -p /opt/rOCCI-server
- mkdir -p /var/log/rocci-server
- chown rocci:rocci /var/log/rocci-server
+ chown rocci:rocci /opt/rOCCI-server
 |-
 |''Tested in Debian 7 Wheezy''
 |''Tested in SL 6.5 Carbon''
 |}
 </LI>
-<LI>Clone code from GitHub. Make sure you are using the ''MASTER'' branch:
+<LI>Clone code from GitHub. Make sure you are using the ''1.0.x'' branch:
  git clone https://github.com/EGI-FCTF/rOCCI-server.git /opt/rOCCI-server
  cd /opt/rOCCI-server
- git checkout master
+ git checkout 1.0.x
+</LI>
+<LI>Create links to system directories (as ''root''):
+ ln -sf /opt/rOCCI-server/log /var/log/rocci-server
+ ln -sf /opt/rOCCI-server/etc /etc/rocci-server
 </LI>
 <LI>Install Ruby dependencies and the Passenger Apache module.
  bundle install --deployment --without development test
