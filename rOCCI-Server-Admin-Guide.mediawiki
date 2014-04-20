@@ -527,6 +527,26 @@ https://github.com/arax/rOCCI-server/blob/master/etc/authn_strategies/keystone/p
 
 = Maintenance =
 
+== Updates from Repository ==
+
+{|
+! APT-based distributions (Debian, Ubuntu, &hellip;)
+! RPM-based distributions (Scientific Linux, CentOS, &hellip;) 
+|-
+|
+''Simply update all packages and restart Apache2. There are no special instructions.''
+|
+''Update all packages and manually update native binaries for Phusion Passenger (instructions below).''
+
+Update Phusion Passenger (follow instructions given to you by the installation script).
+ /opt/occi-server/embedded/bin/passenger-install-apache2-module --auto --languages ruby
+ /opt/occi-server/embedded/bin/passenger-install-apache2-module --snippet \
+ &gt; /etc/httpd/conf.d/passenger.conf
+|-
+|''Tested in Debian 7 Wheezy''
+|''Tested in SL 6.5 Carbon''
+|}
+
 == Updates from Source ==
 
 In case you have installed rOCCI-server from source, you can also obtain updates that way. To update, do the following:
