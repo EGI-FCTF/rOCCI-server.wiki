@@ -538,7 +538,6 @@ https://github.com/arax/rOCCI-server/blob/master/etc/authn_strategies/keystone/p
 |
 ''Update all packages and manually update native binaries for Phusion Passenger (instructions below).''
 
-Update Phusion Passenger (follow instructions given to you by the installation script).
  /opt/occi-server/embedded/bin/passenger-install-apache2-module --auto --languages ruby
  /opt/occi-server/embedded/bin/passenger-install-apache2-module --snippet \
  &gt; /etc/httpd/conf.d/passenger.conf
