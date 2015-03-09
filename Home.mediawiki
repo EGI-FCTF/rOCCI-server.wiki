@@ -1,3 +1,2 @@
-
-[[rOCCI-Server Admin Guide]]
+'''All rOCCI documentation has been moved to [[https://wiki.egi.eu/wiki/ROCCI]]!'''
 
