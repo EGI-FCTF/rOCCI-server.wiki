@@ -1,3 +1,0 @@
-This is just a list of topis we need to cover in the Admin Guide and might forget.
-
-* Allowing rOCCI-server to trigger actions in OpenNebula
